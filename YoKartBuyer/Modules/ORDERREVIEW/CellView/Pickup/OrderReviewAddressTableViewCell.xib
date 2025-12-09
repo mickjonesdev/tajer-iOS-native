@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Bold.ttf">
+            <string>NunitoSans-Bold</string>
+        </array>
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="252" id="KGk-i7-Jjw" customClass="OrderReviewAddressTableViewCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="405" height="252"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="405" height="252"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dIh-JQ-PRW">
+                        <rect key="frame" x="20" y="0.0" width="365" height="45"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Choose Payment Method" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3kp-r9-9BH">
+                                <rect key="frame" x="16" y="10" width="339" height="25"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Bold" family="Nunito Sans" pointSize="18"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="3kp-r9-9BH" firstAttribute="leading" secondItem="dIh-JQ-PRW" secondAttribute="leading" constant="16" id="4mg-yX-wLl"/>
+                            <constraint firstItem="3kp-r9-9BH" firstAttribute="centerY" secondItem="dIh-JQ-PRW" secondAttribute="centerY" id="74s-l7-POM"/>
+                            <constraint firstAttribute="height" constant="45" id="Awd-Ks-PiF"/>
+                            <constraint firstAttribute="trailing" secondItem="3kp-r9-9BH" secondAttribute="trailing" constant="10" id="gpP-B5-cq9"/>
+                        </constraints>
+                    </view>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qwY-gU-wcL" customClass="MSBView" customModule="Tajer___تاجر" customModuleProvider="target">
+                        <rect key="frame" x="20" y="45" width="365" height="197"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" ambiguous="YES" text="Nitesh Kumar" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NZP-l4-ga5">
+                                <rect key="frame" x="15" y="8" width="335" height="22"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Bold" family="Nunito Sans" pointSize="16"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Terry Street Sector 71" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s6e-u8-xrz">
+                                <rect key="frame" x="15" y="35" width="335" height="19.5"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="s6e-u8-xrz" secondAttribute="bottom" constant="10" id="1Lp-OP-96J"/>
+                            <constraint firstItem="NZP-l4-ga5" firstAttribute="top" secondItem="qwY-gU-wcL" secondAttribute="top" constant="8" id="A4r-Q8-bMu"/>
+                            <constraint firstItem="s6e-u8-xrz" firstAttribute="top" secondItem="NZP-l4-ga5" secondAttribute="bottom" constant="5" id="Rz1-aQ-hhp"/>
+                            <constraint firstItem="NZP-l4-ga5" firstAttribute="leading" secondItem="qwY-gU-wcL" secondAttribute="leading" constant="15" id="cWH-PV-fsn"/>
+                            <constraint firstAttribute="trailing" secondItem="NZP-l4-ga5" secondAttribute="trailing" constant="15" id="kva-w7-Hyc"/>
+                            <constraint firstAttribute="trailing" secondItem="s6e-u8-xrz" secondAttribute="trailing" constant="15" id="lw1-Vp-XTG"/>
+                            <constraint firstItem="s6e-u8-xrz" firstAttribute="leading" secondItem="qwY-gU-wcL" secondAttribute="leading" constant="15" id="yIs-Bd-ldh"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="dIh-JQ-PRW" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="6OK-7v-YSU"/>
+                    <constraint firstAttribute="trailing" secondItem="qwY-gU-wcL" secondAttribute="trailing" constant="20" id="GBL-Om-qVS"/>
+                    <constraint firstAttribute="bottom" secondItem="qwY-gU-wcL" secondAttribute="bottom" constant="10" id="HnA-7a-7tT"/>
+                    <constraint firstItem="qwY-gU-wcL" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="JJ9-gJ-0SG"/>
+                    <constraint firstItem="dIh-JQ-PRW" firstAttribute="leading" secondItem="qwY-gU-wcL" secondAttribute="leading" id="XQr-vb-dWC"/>
+                    <constraint firstItem="qwY-gU-wcL" firstAttribute="top" secondItem="dIh-JQ-PRW" secondAttribute="bottom" id="qbr-I0-Whz"/>
+                    <constraint firstItem="dIh-JQ-PRW" firstAttribute="trailing" secondItem="qwY-gU-wcL" secondAttribute="trailing" id="sXo-b2-0MI"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="containerLeading" destination="JJ9-gJ-0SG" id="Ozc-5I-OkA"/>
+                <outlet property="containerTrailing" destination="GBL-Om-qVS" id="as3-ks-884"/>
+                <outlet property="containerView" destination="qwY-gU-wcL" id="PQC-gn-FlA"/>
+                <outlet property="fulladdresslbl" destination="s6e-u8-xrz" id="qFD-yb-fNu"/>
+                <outlet property="layOutHeightHeader" destination="Awd-Ks-PiF" id="cBY-bT-Apm"/>
+                <outlet property="lblHeader" destination="3kp-r9-9BH" id="x5g-aG-KIG"/>
+                <outlet property="userNameLbl" destination="NZP-l4-ga5" id="xsT-zK-EAK"/>
+                <outlet property="viewHeader" destination="dIh-JQ-PRW" id="7my-nU-m43"/>
+            </connections>
+            <point key="canvasLocation" x="193.47826086956522" y="104.46428571428571"/>
+        </tableViewCell>
+    </objects>
+</document>

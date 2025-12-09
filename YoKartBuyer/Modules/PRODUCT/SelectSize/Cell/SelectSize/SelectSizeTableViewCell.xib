@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="208" id="KGk-i7-Jjw" customClass="SelectSizeTableViewCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="399" height="208"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="399" height="208"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Select Size" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="40i-Rt-leN">
+                        <rect key="frame" x="20" y="10" width="359" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="roA-Eu-WsG"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" bounces="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="3Q3-1U-OD0">
+                        <rect key="frame" x="20" y="35" width="359" height="65"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="65" id="68Z-Vk-SSk"/>
+                        </constraints>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" automaticEstimatedItemSize="YES" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="qHT-Xu-nxD">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OHi-NC-ubv">
+                        <rect key="frame" x="0.0" y="108" width="399" height="5"/>
+                        <color key="backgroundColor" name="product_detail_section_devider"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="5" id="unQ-H0-vJa"/>
+                        </constraints>
+                    </view>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="57e-G2-PyE">
+                        <rect key="frame" x="281.5" y="5" width="102.5" height="30"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="30" id="gkj-RD-qZE"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="plain" title="Size Chart"/>
+                        <connections>
+                            <action selector="sizeChartBtnAct:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Eh6-Dd-COe"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="OHi-NC-ubv" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="4MZ-Lg-Tyg"/>
+                    <constraint firstAttribute="bottom" secondItem="OHi-NC-ubv" secondAttribute="bottom" id="4zY-0k-bhF"/>
+                    <constraint firstItem="40i-Rt-leN" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="ANG-cy-mD9"/>
+                    <constraint firstAttribute="trailing" secondItem="40i-Rt-leN" secondAttribute="trailing" constant="20" id="BCk-VG-eho"/>
+                    <constraint firstItem="3Q3-1U-OD0" firstAttribute="top" secondItem="40i-Rt-leN" secondAttribute="bottom" constant="5" id="CCn-eQ-wrY"/>
+                    <constraint firstItem="57e-G2-PyE" firstAttribute="centerY" secondItem="40i-Rt-leN" secondAttribute="centerY" id="JLK-Dw-5rg"/>
+                    <constraint firstItem="OHi-NC-ubv" firstAttribute="top" secondItem="3Q3-1U-OD0" secondAttribute="bottom" constant="8" id="TEr-oR-BwT"/>
+                    <constraint firstItem="40i-Rt-leN" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="WUe-4c-vIr"/>
+                    <constraint firstAttribute="trailing" secondItem="57e-G2-PyE" secondAttribute="trailing" constant="15" id="g4M-GE-yDA"/>
+                    <constraint firstItem="3Q3-1U-OD0" firstAttribute="trailing" secondItem="40i-Rt-leN" secondAttribute="trailing" id="okh-zo-oIy"/>
+                    <constraint firstAttribute="trailing" secondItem="OHi-NC-ubv" secondAttribute="trailing" id="qHU-ci-9Rj"/>
+                    <constraint firstItem="3Q3-1U-OD0" firstAttribute="leading" secondItem="40i-Rt-leN" secondAttribute="leading" id="rHy-Ek-Qrb"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="collectionView" destination="3Q3-1U-OD0" id="pYf-Ql-WyT"/>
+                <outlet property="lblHeading" destination="40i-Rt-leN" id="wI2-ou-KGz"/>
+                <outlet property="sizeChartBtn" destination="57e-G2-PyE" id="jg0-Ub-3gC"/>
+            </connections>
+            <point key="canvasLocation" x="-81.884057971014499" y="46.875"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="product_detail_section_devider">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.94901960784313721" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="BadgesCollectionViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="50" height="56"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="50" height="56"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="banner1" translatesAutoresizingMaskIntoConstraints="NO" id="yV1-98-sJZ" customClass="MSBImageView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="15" y="18" width="20" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="20" id="Uve-pr-GXu"/>
+                            <constraint firstAttribute="width" secondItem="yV1-98-sJZ" secondAttribute="height" multiplier="1:1" id="chz-Dw-R6I"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="yV1-98-sJZ" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="dUH-mT-0N9"/>
+                <constraint firstItem="yV1-98-sJZ" firstAttribute="centerY" secondItem="gTV-IL-0wX" secondAttribute="centerY" id="ftc-uY-TYW"/>
+            </constraints>
+            <size key="customSize" width="50" height="56"/>
+            <connections>
+                <outlet property="badgeImView" destination="yV1-98-sJZ" id="Nkd-mU-Cyc"/>
+            </connections>
+            <point key="canvasLocation" x="147.82608695652175" y="127.90178571428571"/>
+        </collectionViewCell>
+    </objects>
+    <designables>
+        <designable name="yV1-98-sJZ">
+            <size key="intrinsicContentSize" width="750" height="300"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="banner1" width="750" height="300"/>
+    </resources>
+</document>

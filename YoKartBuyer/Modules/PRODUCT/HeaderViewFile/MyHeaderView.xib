@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MyHeaderView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <connections>
+                <outlet property="headerImage" destination="hm2-OL-gWp" id="uk5-Sf-ivc"/>
+                <outlet property="imagesCollectionview" destination="ILl-yR-whH" id="Iu6-Py-iUY"/>
+                <outlet property="pageController" destination="1Fp-mQ-jDL" id="gbN-QK-GyO"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="362" height="300"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView hidden="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="banner" translatesAutoresizingMaskIntoConstraints="NO" id="hm2-OL-gWp">
+                    <rect key="frame" x="0.0" y="20" width="362" height="280"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </imageView>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" pagingEnabled="YES" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="ILl-yR-whH">
+                    <rect key="frame" x="0.0" y="0.0" width="362" height="300"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="vl1-D7-PZu">
+                        <size key="itemSize" width="50" height="50"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+                <pageControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="3" translatesAutoresizingMaskIntoConstraints="NO" id="1Fp-mQ-jDL">
+                    <rect key="frame" x="121" y="270" width="120" height="30"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="30" id="1nw-nq-QRy"/>
+                        <constraint firstAttribute="width" constant="120" id="u3M-km-XhF"/>
+                    </constraints>
+                    <color key="pageIndicatorTintColor" systemColor="opaqueSeparatorColor" red="0.77647058820000003" green="0.77647058820000003" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <color key="currentPageIndicatorTintColor" red="0.1137254902" green="0.63137254899999995" blue="0.94901960780000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                </pageControl>
+            </subviews>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="ILl-yR-whH" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" id="2Ek-YB-5WC"/>
+                <constraint firstItem="1Fp-mQ-jDL" firstAttribute="centerX" secondItem="ILl-yR-whH" secondAttribute="centerX" id="6lB-Nd-bua"/>
+                <constraint firstItem="ILl-yR-whH" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" id="EwV-V3-Xq6"/>
+                <constraint firstItem="1Fp-mQ-jDL" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" id="oHC-Jx-MFw"/>
+                <constraint firstItem="ILl-yR-whH" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="w2w-uM-vPA"/>
+                <constraint firstItem="ILl-yR-whH" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="xf3-Id-TI0"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <point key="canvasLocation" x="22.399999999999999" y="98.950524737631198"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="banner" width="328" height="218.5"/>
+    </resources>
+</document>

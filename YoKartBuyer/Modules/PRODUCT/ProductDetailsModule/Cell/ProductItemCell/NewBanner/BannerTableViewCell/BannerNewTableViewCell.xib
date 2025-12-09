@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="220" id="KGk-i7-Jjw" customClass="BannerNewTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="364" height="220"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="364" height="220"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" bounces="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="pKz-Qx-CiW">
+                        <rect key="frame" x="0.0" y="15" width="364" height="170"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="40" minimumInteritemSpacing="40" id="8I3-SO-8Lb">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="20" minY="0.0" maxX="20" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                    <pageControl hidden="YES" opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="3" translatesAutoresizingMaskIntoConstraints="NO" id="eo4-i1-iKQ">
+                        <rect key="frame" x="122" y="185" width="120" height="35"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <color key="pageIndicatorTintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="currentPageIndicatorTintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </pageControl>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6am-T8-ycj" customClass="JXPageControlLine" customModule="JXPageControl">
+                        <rect key="frame" x="10" y="200" width="344" height="20"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="tgh-k1-d6Z"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="size" keyPath="indicatorSize">
+                                <size key="value" width="30" height="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="columnSpacing">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="6am-T8-ycj" secondAttribute="bottom" id="ChL-tJ-lxD"/>
+                    <constraint firstItem="pKz-Qx-CiW" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="15" id="REr-7n-zhM"/>
+                    <constraint firstItem="pKz-Qx-CiW" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="e1y-0h-q2t"/>
+                    <constraint firstItem="6am-T8-ycj" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="hDd-gH-qeW"/>
+                    <constraint firstItem="6am-T8-ycj" firstAttribute="top" secondItem="pKz-Qx-CiW" secondAttribute="bottom" constant="15" id="ney-Pq-kuk"/>
+                    <constraint firstAttribute="trailing" secondItem="pKz-Qx-CiW" secondAttribute="trailing" id="qG4-vI-Wg2"/>
+                    <constraint firstAttribute="trailing" secondItem="6am-T8-ycj" secondAttribute="trailing" constant="10" id="yA2-iw-Ve4"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="layoutHeightBanner" destination="tgh-k1-d6Z" id="cK2-NC-8A7"/>
+                <outlet property="pageControl" destination="eo4-i1-iKQ" id="TVe-6M-MR2"/>
+                <outlet property="pageControlView" destination="6am-T8-ycj" id="fzk-0f-pH6"/>
+                <outlet property="sliderCollectionView" destination="pKz-Qx-CiW" id="NI6-cj-dmh"/>
+            </connections>
+            <point key="canvasLocation" x="163.768115942029" y="121.875"/>
+        </tableViewCell>
+    </objects>
+</document>

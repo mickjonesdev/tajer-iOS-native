@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Bold.ttf">
+            <string>NunitoSans-Bold</string>
+        </array>
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="75" id="KGk-i7-Jjw" customClass="PaymentSummaryHeaderViewCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="473" height="75"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="473" height="75"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rzW-DE-778">
+                        <rect key="frame" x="15" y="0.0" width="443" height="75"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Choose Payment Method" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9bb-42-d38">
+                                <rect key="frame" x="16" y="25" width="208" height="25"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Bold" family="Nunito Sans" pointSize="18"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DR8-pq-Ed5">
+                                <rect key="frame" x="297" y="15" width="130" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="AWm-c0-OFs"/>
+                                    <constraint firstAttribute="width" constant="130" id="bjj-Hu-J7Y"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="15"/>
+                                <state key="normal" title="+ Add New Card">
+                                    <color key="titleColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                </state>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="DR8-pq-Ed5" secondAttribute="trailing" constant="16" id="0pb-YY-gfX"/>
+                            <constraint firstItem="9bb-42-d38" firstAttribute="leading" secondItem="rzW-DE-778" secondAttribute="leading" constant="16" id="ALh-L2-r5D"/>
+                            <constraint firstItem="9bb-42-d38" firstAttribute="centerY" secondItem="rzW-DE-778" secondAttribute="centerY" id="JLr-D6-f2H"/>
+                            <constraint firstItem="DR8-pq-Ed5" firstAttribute="centerY" secondItem="rzW-DE-778" secondAttribute="centerY" id="MdO-ny-1t2"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="rzW-DE-778" secondAttribute="bottom" id="4Rx-Wd-4pL"/>
+                    <constraint firstAttribute="trailing" secondItem="rzW-DE-778" secondAttribute="trailing" constant="15" id="H0G-vF-0H2"/>
+                    <constraint firstItem="rzW-DE-778" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="HZM-6B-svS"/>
+                    <constraint firstItem="rzW-DE-778" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="tyo-YX-N36"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="addNewCardBtn" destination="DR8-pq-Ed5" id="g5d-eg-KiW"/>
+                <outlet property="containerView" destination="H2p-sc-9uM" id="ZpH-mj-6LU"/>
+                <outlet property="hedareLabel" destination="9bb-42-d38" id="KIl-Bn-Oxr"/>
+                <outlet property="viewBackground" destination="rzW-DE-778" id="StX-UL-7sa"/>
+            </connections>
+            <point key="canvasLocation" x="25.362318840579711" y="163.72767857142856"/>
+        </tableViewCell>
+    </objects>
+</document>

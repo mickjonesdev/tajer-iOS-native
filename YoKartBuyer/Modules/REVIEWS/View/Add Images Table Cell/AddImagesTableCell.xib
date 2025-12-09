@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="AddImagesTableCell" id="KGk-i7-Jjw" customClass="AddImagesTableCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="333" height="276"/>
+            <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="333" height="276"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="8hX-CR-e0W">
+                        <rect key="frame" x="18" y="20" width="237" height="118"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="751" text="Add your product photos" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CBb-Y2-grC">
+                                <rect key="frame" x="0.0" y="0.0" width="237" height="20.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="Stand a chance to get featured with the product and become an inspiration for millions of customers." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XJg-Nz-kZY">
+                                <rect key="frame" x="0.0" y="26.5" width="237" height="91.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="XJg-Nz-kZY" secondAttribute="bottom" id="1cv-kY-SG3"/>
+                            <constraint firstItem="XJg-Nz-kZY" firstAttribute="top" secondItem="CBb-Y2-grC" secondAttribute="bottom" constant="6" id="1lL-Tg-vZ8"/>
+                            <constraint firstItem="CBb-Y2-grC" firstAttribute="leading" secondItem="8hX-CR-e0W" secondAttribute="leading" id="6he-zC-WnG"/>
+                            <constraint firstItem="CBb-Y2-grC" firstAttribute="top" secondItem="8hX-CR-e0W" secondAttribute="top" id="BQy-WM-SFc"/>
+                            <constraint firstItem="CBb-Y2-grC" firstAttribute="leading" secondItem="8hX-CR-e0W" secondAttribute="leading" id="JNE-Mf-Ivp"/>
+                            <constraint firstAttribute="trailing" secondItem="CBb-Y2-grC" secondAttribute="trailing" id="JNU-0x-bzI"/>
+                            <constraint firstItem="XJg-Nz-kZY" firstAttribute="leading" secondItem="8hX-CR-e0W" secondAttribute="leading" id="KLY-sC-tIp"/>
+                            <constraint firstAttribute="trailing" secondItem="XJg-Nz-kZY" secondAttribute="trailing" id="KW1-Mi-UCR"/>
+                            <constraint firstAttribute="trailing" secondItem="CBb-Y2-grC" secondAttribute="trailing" id="huT-Xf-R7g"/>
+                            <constraint firstItem="XJg-Nz-kZY" firstAttribute="top" secondItem="CBb-Y2-grC" secondAttribute="bottom" constant="6" id="kvX-YC-jLp"/>
+                        </constraints>
+                    </stackView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mv5-Xt-aNL" customClass="MSBButton" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="265" y="20" width="50" height="50"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="13P-04-BNi"/>
+                            <constraint firstAttribute="width" constant="50" id="afM-5l-At5"/>
+                        </constraints>
+                        <state key="normal" image="icon_add_images"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                        <connections>
+                            <action selector="btnAddImages:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="PRG-Yu-g8t"/>
+                        </connections>
+                    </button>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="KTg-Qz-4Yk">
+                        <rect key="frame" x="13" y="146" width="307" height="120"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="120" id="nO9-wm-Qfy"/>
+                        </constraints>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="wGp-Gm-pvN">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="8hX-CR-e0W" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="18" id="2xq-Aa-Yx2"/>
+                    <constraint firstItem="8hX-CR-e0W" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="20" id="8jO-0W-Xsc"/>
+                    <constraint firstItem="KTg-Qz-4Yk" firstAttribute="top" secondItem="8hX-CR-e0W" secondAttribute="bottom" constant="8" symbolic="YES" id="GZW-TV-CCc"/>
+                    <constraint firstAttribute="bottom" secondItem="KTg-Qz-4Yk" secondAttribute="bottom" constant="10" id="Hji-L1-DeH"/>
+                    <constraint firstItem="mv5-Xt-aNL" firstAttribute="leading" secondItem="8hX-CR-e0W" secondAttribute="trailing" constant="10" id="Ts2-DU-nGu"/>
+                    <constraint firstItem="KTg-Qz-4Yk" firstAttribute="trailing" secondItem="mv5-Xt-aNL" secondAttribute="trailing" constant="5" id="cOY-UP-Sqk"/>
+                    <constraint firstItem="KTg-Qz-4Yk" firstAttribute="leading" secondItem="8hX-CR-e0W" secondAttribute="leading" constant="-5" id="kDj-DO-Byp"/>
+                    <constraint firstItem="mv5-Xt-aNL" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="20" id="nOp-vY-S8I"/>
+                    <constraint firstAttribute="trailing" secondItem="mv5-Xt-aNL" secondAttribute="trailing" constant="18" id="vyv-t8-Q4S"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnAddImage" destination="mv5-Xt-aNL" id="MMA-hw-Fhs"/>
+                <outlet property="collectionView" destination="KTg-Qz-4Yk" id="6bi-TB-Shz"/>
+                <outlet property="collectionViewHeightAnchor" destination="nO9-wm-Qfy" id="CUh-GT-dF5"/>
+                <outlet property="lblDescription" destination="XJg-Nz-kZY" id="5Pg-V4-bYW"/>
+                <outlet property="lblTitle" destination="CBb-Y2-grC" id="bZF-Tf-c3X"/>
+            </connections>
+            <point key="canvasLocation" x="131.15942028985509" y="201.5625"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="mv5-Xt-aNL">
+            <size key="intrinsicContentSize" width="30" height="24"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="icon_add_images" width="30" height="24"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

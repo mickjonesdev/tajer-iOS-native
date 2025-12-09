@@ -1,0 +1,731 @@
+/*
+ Localizable.strings
+ YoKartBuyer
+ 
+ Created by Mac on 7/18/19.
+ Copyright © 2019 FatBit.com. All rights reserved.
+ */
+
+//MARK:- User Interface Key
+"app_i_agree" = "I Agree";
+"app_email_cannot_be_empty" = "Email cannot be empty";
+"app_please_enter_a_valid_email" = "Please enter a valid email";
+"app_phone_number_cannot_be_empty" = "Phone number cannot be empty";
+"app_phone_number_must_be_between_digits" = "Phone number must be between 7 to 15 digits";
+"app_please_select_a_country" = "Please select a country";
+"app_report_form" = "Report Form";
+"app_report_title" = "Report Title";
+"app_error_report_comment" = "Report comments Is Mandatory";
+"app_error_report_title" = "Report title Is Mandatory";
+"app_report_comment" = "Report Comments";
+"app_notify_me" = "Notify Me";
+
+"app_logout" = "Logout";
+"app_member_exclusive" = "app_members_exclusive";
+"app_settings" = "Settings";
+"app_reach_out_to_us" = "Reach Out To Us";
+"app_all_tajer_user_agreement" = "All Tajer User Agreement";
+"app_cart_existing" = "هل تريد استبدال عناصر المتجر الموجودة؟";
+"app_sign_in"                  = "Sign in";
+"APP_YO_KART"                   = "Tajer - تاجر";
+"app_yo_kart"                  = "Tajer - تاجر";
+"app_signin_with_email"       = "Sign in with Email";
+"app_or"                       = "or";
+"app_signin_with_social"      = "Sign in with Social";
+"app_forgot_pass"              = "Forgot Password?";
+"app_dont_have_an_account"         = "Don't have an account";
+"app_username_email"            = "Username/Email";
+"app_password"                     = "Password";
+"app_name"                         = "Name";
+"app_create_an_account"            = "Create an account";
+"app_username"                     = "Username";
+"app_email"                        = "Email";
+"app_confirm_password"             = "Confirm New Password";
+"app_caption_newsletter_text"
+= "Sign me up for exclusive newsletterapp deals,sweepstakes and 24 hours sales only available to subscribers";
+"app_and"                          = "and";
+"app_terms_and_privacy"            = "I Agree to the";
+"app_i_agree_to_the"                = "I Agree to the";
+ "app_alerady_have_account"      = "Already have an account";
+"app_agree_terms_conditions"       = "I Agree to the Terms of Services and Privacy Policy";
+"app_signup"                      = "Sign up";
+"app_enter_your_email_reset_your_password" = "Enter your email or phone number to reset your password";
+"app_cancel"                       = "Cancel";
+"app_proceed"                      = "Proceed";
+"app_Ok"                           = "Okay";
+"app_sign_in_account_with_social"  = "Sign in an account with social";
+"app_points"                       = "Points";
+"app_network_loss_error"           = "To use Tajer - تاجر App,turn on mobile data or connect to Wi-Fi";
+
+//MARK:- Validation Keys
+"app_error_agree_terms_conditions"  = "Please select agree terms and conditions";
+"app_please_enter_your_password"   = "Please enter your password";
+"app_please_enter_your_registered_email_address" = "Please enter your registered email address";
+"app_please_enter_your_name"             = "Please enter your name";
+"app_Please_enter_your_username" = "Please enter your username";
+"app_please_enter_your_email_address"    = "Please enter your email address";
+"app_please_enter_valid_email"   = "Please enter valid email";
+"app_please_enter_phone_number"  = "Please enter phone number";
+"app_confirm_password_does_not_match" = "Confirm password does not match";
+"app_withdraw"             = "Withdraw";
+"app_btn_add_Money"            = "Add Money";
+"app_you_dont_have_sufficient_wallet_balance" = "You don't have sufficient wallet balance";
+"app_credit"      = "Credit";
+"app_debit"       = "Debit";
+"app_hint_amount" = "Enter Amount";
+"app_error_enter_amount" = "Please enter valid amount";
+"app_please_enter_withdrwal_amount" = "Please enter withdrwal amount";
+"app_please_enter_valid_amount" = "Please enter valid amount";
+"app_please_enter_bank_name" = "Please enter bank name";
+"app_please_enter_account_holder_name" = "Please enter account holder name";
+"app_please_enter_account_number" = "Plapp_ease enter account number";
+"app_please_enter_IFSC_code" = "Please enter IFSC code";
+"app_please_select_country_name"  = "Please select country name";
+"app_please_select_state_name"  = "Please select state name";
+"app_please_enter_city_name"  = "Please enter city name";
+"app_please_enter_your_current_password"  = "Please enter your current password";
+"app_please_enter_your_new_password"      = "Please enter your new password";
+"app_your_password_must_be_eight_characters" = "Your password must be eight characters";
+"app_please_enter_your_confirm_password" = "Please enter confirm password";
+"app_confirm_password_does_not_match"    = "Confirm password does not match";
+"app_please_enter_your_new_email"        = "Please enter your new email";
+"app_please_enter_confirm_email"         = "Please enter confirm email";
+"app_confirm_email_does_not_match"       = "Confirm email does not match";
+"app_please_select_payment_method"       = "Please Select Payment Method";
+"app_please_enter_valid_phone_number"    = "Please enter valid phone number";
+"app_error_select_payment_method" = "Please select payment method";
+
+//MARK:- PlaceHolder
+"app_caption_other_info" = "Other Info Instructions";
+"app_caption_bank_address" = "Bank Address";
+"app_caption_new_email"            = "New Email";
+"app_caption_confirm_new_email"    = "Confirm New Email";
+"app_caption_current_password"     = "Current Password";
+"app_caption_new_password"         = "New Password";
+"app_hint_bank_name"            = "Bank Name";
+"app_hint_account_holder_name"  = "Account Holder Name";
+"app_hint_account_number"       = "Account Number";
+"app_hint_ifsc_code"            = "IFSC Code";
+"app_hint_customer_name"        = "Customer Name";
+"app_hint_phone_number"         = "Phone Number";
+"app_hint_date_of_birth"        = "Date of Birth";
+"app_hint_country"              = "Country";
+"app_hint_state"                = "State";
+"app_hint_city"                 = "City";
+"app_you_have_no_items_favorite_list" = "You have no items in your favorite list";
+"app_login_to_add_items_in_your_favorite" = "Login to add items in your favorite";
+"app_There_are_no_items_in_your_favorite_list" = "There are no items in your favorite list";
+
+
+//MARK:- View Controller Titles
+"app_cart_note" = "Taxes are not included in the shipping charges and are based on your country's tax regulations and policies. All charges, including taxes, duties, and any additional fees, are the responsibility of the buyer.";
+"app_my_Account"           = "My Account";
+"app_cart"                 = "Cart";
+"app_items"                = "Items";
+"app_favorite"             = "Favourites";
+"app_requets"              = "Requests";
+"app_return_"               = "Return";
+"app_notification"         = "Notifications";
+"app_search"               = "Search";
+"app_i_am_looking_for"     = "I Am looking for";
+"app_downloads"            = "Downloads";
+"app_files"                = "Files";
+"app_links"                = "Links";
+"app_wallet"               = "Wallet";
+"app_btn_withdraw"         = "Withdraw Request";
+"app_rewards_offer"        = "Rewards and Coupons";
+"app_coupons_list"         = "Coupons List";
+"app_reward_point"         = "Rewards Points";
+"app_order_requests"       = "Order Requests";
+"app_return_request_details" = "Return Request Detail";
+"app_filter"                 = "Filter";
+"app_featrure_Categories"    = "Featrure Categories";
+"app_privacy_policy"         = "Privacy Policy";
+"app_share_earn"             = "Share and Earn";
+"app_contact_us"             = "Contact Us";
+"app_change_password"        = "Change Password";
+"app_change_email"           = "Change Email";
+"app_bank_info"              = "Bank Info";
+"app_payment"                = "Payment";
+"app_payment_methods"        = "Payment Methods";
+"app_order_contains"         = "Order Contains";
+"app_my_order"              = "My Orders";
+"app_addresses"           = "Addresses";
+"app_delivery_address"      = "Delivery Address";
+"app_feature_categories"     = "Feature Categories";
+"app_shipping_summery"       = "Shipping Summary";
+"app_next"                   = "Next";
+"app_item"                   = "Item";
+"app_change_currency"        = "Change Currency";
+
+
+
+//MARK:- Constant Key and Key Labels
+"app_and"       = "and";
+"app_off"       = "off";
+"app_minorder"  = "Min Order";
+"app_n_a"       = "N/A";
+"app_added_date" = "Added Date";
+"app_expiry_date" = "Expiry Date";
+"app_points"  = "Points";
+"app_enjoy"    = "Enjoy";
+"app_reason" = "Reason:";
+"app_label_reason" = "Reason";
+
+"app_caption_model" = "Model";
+"app_caption_sku" = "Sku";
+"app_caption_brand" = "Brand";
+"app_zip" = "Zip";
+"app_phone_number" = "Phone";
+"app_label_vendor_address" = "Vendor Return Address";
+"app_btn_messages"    = "Messages";
+"app_label_id"              = "ID";
+"app_date"            = "Date";
+"app_label_product"   = "Product";
+"app_label_qtyy"      = "Return Qty";
+"app_label_request_type" = "Request Type";
+"app_label_amount"       = "Amount";
+"app_label_status"       = "Status";
+"app_free_shipping_available_for_this_shop"  = "Free shipping available for this shop";
+"app_free_shipping_available"    =  "Free shipping available on orders above";
+"app_from_this_shop"       = "from this shop";
+"app_Shop"                 = "Shop";
+"app_quantity"             = "Quantity";
+"app_select_shipping"     = "Select Shipping";
+"app_done"                = "Done";
+"app_add_to_cart"         = "Add to cart";
+"app_buy_now"             = "Buy now";
+"app_services"            = "Services";
+"app_volume_discount"     = "Volume Discount";
+"app_options"             = "Options";
+"app_popular"             = "Popular";
+"app_rating"              = "Rating";
+"app_sort_by"             = "Sort By";
+"app_wishlist"            = "Wishlist";
+"app_price_low_to_high"   = "Price(Low to High)";
+"app_price_high_to_low"   = "Price (High to Low)";
+"app_please_login_to_add_items_in_wishlist" = "Please login to add items in Favourite";
+"app_products_not_available"   = "Products not Available";
+"app_write_your_message"  = "Write Your Message";
+"app_please_enter_subject"  = "Please enter subject";
+"app_please_enter_message" = "Please enter message";
+"app_helpful"     = "HelpFul";
+"app_unHelpful"   = "UnHelpful";
+"app_not_helpfull"  = "Not HelpFul";
+"app_want_more_offers_or_less"  = "Want more offers or less?";
+
+
+
+"app_share_text1"  =    "Start sharing your unique URL on Facebook, Twitter, LinkedIn, Blog, Email and ask friends to sign up and purchase. You and your friend may get rewards benefits on sign up and making purchase with us, which can be used against item purchase";
+"app_share_text2"   = "ou may copy invitation link below and share to your friends on social channels Facebook, Twitter, LinkedIn, Blog, Email etc.";
+"app_type_message_here"                      = "Type message here";
+"app_choose_image"                           = "Choose Image";
+"app_camera"                                 = "Camera";
+"app_gallery"                                = "Gallery";
+"app_remove_image"                           = "Remove Image";
+"app_apply"                                  = "Apply";
+"app_pay_amount"                             = "Pay Amount";
+"app_rewards_Points_Aviable_for_this_order"  = "rewards Points Aviable for this order";
+"app_applied_wallet_credit"             = "Applied Wallet Credit";
+"app_apply_wallet_credit"               = "Apply Wallet Credit";
+"app_remove"                            = "Remove";
+"app_payment_to_be_made"                = "Applied Wallet Money";
+"app_cart_Review"                       = "Cart Review";
+"app_order_confirmation"                = "Order Confirmation";
+"app_thank_you"                         = "Thank You";
+"app_your_order_has_been_placed"        = "Your order has been placed";
+"app_total"                             = "Total";
+"app_review_or_edit_your_Order"         = "Review or edit your Order";
+"app_continue_shopping"                 = "Continue Shopping";
+"app_billing_details"                   = "Billing Details";
+"app_shipping_details"                  = "Shipping Details";
+"app_add_review"                        = "Add Review";
+
+"app_please_fill_all_the_mandatory_data" = "Please fill all the mandatory data";
+"app_please_select_shipping_address"     = "Please select shipping address";
+"app_delete_Address"                     = "Delete Address";
+"app_are_you_sure_you_want_to_delete_this_address" = "Are you sure you want to delete this address?";
+"app_delete"                             = "Delete";
+"app_submit"                             = "Submit";
+"app_update"                             = "Update";
+
+"app_orders"    =  "Orders";
+"app_downloads" =  "Downloads";
+"app_address"   = "Address";
+"app_faq"       = "FAQ";
+"app_cart"      = "Cart";
+"app_logout_from_device" = "Logout from device";
+"app_move_to_cart"       = "Move to Cart";
+"app_your_cart_is_empty" = "Your cart is empty";
+"app_add_items_to_it_now" = "Add items to it now";
+"app_your_wishlist_is_empty" = "Your wishlist is empty";
+"app_there_are_no_items_in_wishlist" = "There are no items in your wishlist";
+"app_shop_now"                       = "Shop Now";
+"app_login_to_add_items_in_your_wishlist" = "Login to add items in your wishlist";
+"app_login"   = "Login";
+"app_please_signin_for_more_options" = "Please Sign in for more options";
+"app_skip_for_now"                    = "Skip for now";
+"app_view_all"                        = "View all";
+"app_proceed_to_checkout"             = "Proceed to Checkout";
+"app_deliver_here"                    = "Deliver here";
+"app_add_a_new_address"               = "Add a new address";
+"app_pay_amount"                      = "Pay Amount";
+"app_submit"                          = "Submit";
+"app_please_enter_Promo_code"         = "Please enter Coupon code";
+"app_select_another_address"          = "Please Select Another Address";
+"app_sorry"                           = "Sorry";
+"app_something_went_wrong"            = "Something went wrong";
+"app_try_differnt_payment_method"         = "Please try a different payment method";
+"app_back_to_cart"                        = "Back To Cart";
+"app_please_enter_valid_reward_point"     = "Please enter valid reward point";
+"app_Copied"                              = "Copied";
+"app_price_details"                       = "Price Details";
+"app_your_recent_purchase"                = "Your recent purchase";
+"app_select_another_payment_method"       = "Select another payment method";
+"app_download_file_date_expire"           = "Download file date expire";
+"app_continue_shopping"                   = "Continue Shopping";
+"app_subTotal"                            = "SubTotal";
+"app_please_select_shipping_method"       = "Please Select Shipping Method";
+"app_view_more_sellers"                   = "View more sellers";
+"app_ask_questions"                       = "Ask Questions";
+"app_ask_a_questions"                     = "Ask a Questions";
+"app_sold_by"                             = "Sold by";
+"app_swipe_card_for_more_options"         = "Swipe card for more options";
+"app_we_have_sent_you_email_confirmation" = "We\'ve sent you e-mail confirmation";
+
+
+//MARK:- NO Data Found Labels
+
+"app_you_have_no_recent_order_yet"         = "You have no recent orders yet";
+"app_you_have_no_notification_yet"         = "You have no notification yet";
+"app_you_have_no_recent_downloads_yet"     = "You have no recent downloads yet";
+"app_you_have_no_recent_cancel_order_yet"  = "You have no recently cancelled orders yet";
+"app_you_have_no_recent_return_order_yet"  = "You have no recently return orders yet";
+"app_you_have_no_wallet_transaction_yet"   = "You have no wallet transactions yet";
+"app_you_have_no_message_yet"              = "You have no messages yet";
+"app_you_have_no_address"                  = "You have no addresses added";
+"app_you_have_no_coupons"                  = "You have no Coupons";
+"app_you_have_no_reward_points"            = "You have no Rewards points";
+" "                        = "No Data Found";
+
+
+
+//MARK:- Pending Keys
+"app_signup_with_email"    = "Sign up with email";
+"app_edit_profile"         = "Edit Profile";
+"app_edit_bank_details"     = "Edit Bank Details";
+"app_caption_no_transactions" = "No Transactions";
+"app_caption_transactions"  = "Transactions";
+"app_caption_add_money_wallet" = "Add Money to Wallet";
+"app_address_label"            = "Address label(eg.Home,Office,Other)";
+"app_address_line1"            = "Address Line 1";
+"app_address_line2"            = "Address Line 2";
+"app_postal_code"              = "Postal Code";
+"app_mark_as_default_address"  = "Mark as Default Address";
+"app_caption_copy"             = "Copy";
+"app_caption_share"            = "Share";
+"app_want_to_logout"           = "Do you want to logout?";
+
+"app_login"                    = "Sign in";
+"app_save"                     = "Save";
+"app_browse_by_category" = "Browse by Category";
+"app_see_more_products"  = "See More Products";
+"app_shipping"           = "Shipping";
+"app_rewards_ptn_available_for_this_order" = "Reward points available for this order";
+"app_payment_method"                = "Payment Method";
+"app_write_a_review"                = "Write a Review";
+"app_email_order_receipt"           = "Email Order Receipt";
+"app_payment_mode"       = "Payment Mode";
+"app_shipping_mode"      = "Shipping Mode";
+"app_trans_id"           = "Txn id:";
+"app_caption_bank_name"  = "Bank Name";
+"app_caption_account_holder_name" = "Account Holder Name";
+"app_caption_account_number"  = "Account Number";
+"app_label_comments"         = "Comment";
+"app_order_on"  = "Order on :";
+"app_promo_code" = "Promo code";
+"app_from"       = "From:";
+"app_to"         = "To:";
+"app_caption_send_message"  = "Send Message";
+"app_subject"               = "Subject";
+"app_your_contact_information_will_not_be_shared_with_the_merchant" = "Your contact information will not be shared with the merchant.";
+"app_reset"                = "Reset";
+"app_category"             = "Category";
+"app_home"               = "Home";
+"app_account"            = "Account";
+"app_flat"               = "Flat";
+"app_description"          = "Description";
+"app_upto"               = "Upto";
+
+"app_share"              = "Share";
+"app_wallet_balance"     = "Wallet Balance";
+"app_transactions"       = "Transactions";
+"app_edit"              = "Edit";
+"app_got_it"             = "Got it";
+"app_select_shipping"    = "Select Shipping";
+"app_review"             = "Review";
+"app_swipe_for_more_options" = "Swipe for more options";
+
+"app_off_upto"              = "off upto";
+"app_change_language"   = "Change Language";
+"app_re_order"           = "Re-Order";
+"app_money_in_your_wallet" = "Money in your wallet";
+"app_currency_updated_successfully" = "Currency updated successfully";
+"app_move_to"                        = "Move to";
+"app_add_shipping"       = "Add Shipping";
+"app_to_change_languages_close_the_app_and_restart_it" = "To change languages close the app and restart it.";
+"app_close"     = "Close";
+"app_min_price"     = "Min. Price";
+"app_max_price"     = "Max. Price";
+"app_please_login_send_to_shop" = "Please login send message to shop";
+"app_select"                = "Select";
+"app_server_error"          = "Server Error";
+"app_please_try_again"      = "Please try again later";
+"app_something_went_wrong"  = "Something went wrong";
+"app_internet_connection"   = "The Internet connection appears to be offline.";
+"app_network_error"         = "Network Error";
+"app_download_times"        = "Download Time :";
+"app_download_count"        = "Downloaded Count:";
+"app_links"                 = "Link";
+"app_labelname"             = "Name";
+"app_title"                 = "Title";
+"app_label_date"            = "Date";
+"app_volume_discount"       = "Volume Discount";
+"app_buy"                   = "Buy";
+"app_get"                   = "Get";
+"app_or_more"               = "or more";
+"app_discount"              = "discount";
+
+
+//New Updations
+"app_terms"              = "Terms of Service";
+"app_read_more"          = "Read More";
+"app_Ok"                 = "Okay";
+"app_download"           = "Download";
+"app_terms_of_services"   = "Terms of Services";
+"app_sold_out"               = "Sold Out";
+"app_your_favorite_is_empty"  = "Your favorite list empty?";
+
+
+//NEW Keys
+"app_explore"  = "Explore";
+"app_categories" = "Categories";
+"app_browse" = "Browse";
+"app_shops" = "Shops";
+"app_update_phone" = "Update Phone Number";
+"app_change_phone" = "Change Phone Number";
+"app_update_email" = "Update Email";
+"app_use_email_instead" = "Use Email Instead";
+"app_use_phone_number_instead" = "Use Phone Number Instead";
+"app_verification"  = "Verification";
+"app_resend" = "Resend";
+"app_send_otp_in" = "Send Otp in";
+"app_verification_text" = "Please enter the verification code sent to";
+"app_not_receive_verification_code" = "If you didn't receive verification code";
+"app_read_notification" = "Read All";
+"app_alerts" = "Alerts";
+"app_offers" = "Offers";
+
+
+//NEW ADD FOR IOS
+"app_voice_search_txt" = "Tap Here on Mic and Say Something to Search!";
+"app_resend_otp" = "Resend OTP";
+"app_click_here" = "Click Here";
+"app_please_enter_valid_otp" = "Please enter valid OTP";
+"app_show_more" = "Show More";
+"app_view_more_sellers"  = "View more sellers";
+"app_ask_questions"      = "Ask Questions";
+"app_ask_a_questions"                     = "Ask a Questions";
+"app_please_review_the_Product"         = "Please Review the Product";
+"app_please_enter_message" = "Please enter message";
+"app_i_am_listening" = "Say something I am Listening";
+"app_voice_search" = "Voice Search";
+
+
+
+//NEW RELEASE KEYS
+
+;
+
+
+
+
+// KEYS
+"app_term_condition" = "Terms & Conditions";
+"app_make_suggestion" = "Make a Suggestion";
+"app_qty" = "Qty";
+"app_pickup_order" = "Pickup Order";
+"app_order_details" = "Order Details";
+"app_sold_by" = "Sold By";
+"app_save_for_later" = "Save for Later";
+"app_you_have_total" = "You have total";
+"app_enter_points_to_redeem" = "Enter points to redeem";
+"app_points" = "Points";
+"app_but_you_can_redeem" = "but you can redeem";
+"app_at_one_time" = "at one time";
+"app_available_balance" = "AVAILABLE BALANCE";
+"app_payment_details" = "Payment Details";
+"app_add_a_new_card"  = "Add a new Card";
+"app_make_default"    = "MAKE DEFAULT";
+"app_remove"          = "REMOVE";
+"app_card_holder_name" = "CARD HOLDER NAME";
+"app_validity"         = "VALIDITY"
+"app_please_enter_bank_address" = "Please enter bank address";
+"app_please_enter_other_info" = "Please enter comments/ other info";
+"app_home" = "Home";
+"app_work" = "Work";
+"app_others" = "Others";
+"app_shipping_address" = "Shipping Address";
+"app_billing_address" = "Billing Address";
+"app_orderId"  = "OrderID";
+"app_order_status" = "Order Status";
+"app_please_select_time_slot" = "Please select time slot";
+"app_add_new_wishlist"  = "Add New WishList";
+"app_brand_list" = "Brand List";
+"app_all" = "All";
+"app_bank_withdraw" = "Bank Withdraw";
+"app_paypal_withdraw" = "PayPal Withdraw";
+"app_please_select_billing_address"     = "Please select billing address";
+"app_card_list" = "Card List";
+"app_please_add_your_card_details_for_further_process" = "Please add your card details for further process";
+"app_login_required" = "Login Required";
+"app_item_not_available_for_shipping_pickup_entire_order" = "Item not available for shipping Pickup entire order";
+"app_please_select_coupon_code" = "Please select coupon code";
+"app_card_holder" = "Card Holder";
+"app_please_select_pickup_address" = "Please select pickup address";
+"app_save_card_for_future_payments" = "Save card for future payments";
+"app_add_card" = "Add Card";
+"app_pay_now" = "Pay Now";
+"app_tracking_no" = "Tracking No";
+"app_search_for_area_landmark_locality" = "Search for area landmark,locality";
+"app_current_location" = "Current Location";
+"app_using_gps" = "Using GPS";
+"app_search_location" = "Search Location";
+"app_location_not_found" = "Location not found";
+"app_order_tracking" = "Order Tracking";
+"app_bussiness_name" = "Bussiness name";
+"app_branch" = "Branch";
+"app_bank_transfer" = "Bank Transfer";
+"app_please_enter_payment_method_name" = "Please enter payment method name";
+"app_please_enter_transcation_id" = "Please enter transaction Id";
+"app_payment_method" = "Payment Method";
+"app_transaction_id" = "Transaction Id";
+"app_edit_address" = "Edit Address";
+"app_enter_your_first_address" = "Please enter your first address";
+"app_please_enter_your_postal_code" = "Please enter your postal code";
+"app_select_coupon_code" = "Select coupon code";
+"app_pickup_details" = "Pickup Details";
+"app_pickup_date_and_time" = "Pickup Date & Time";
+"app_list_name" = "List Name";
+"app_please_enter_list_name" = "Please enter list name";
+"app_create_wishlist" = "Create WishList"
+"app_create" = "Create";
+"app_apply_coupon" = "Apply Coupon";
+"app_proceed_to_checkout" = "Proceed to Checkout";
+"app_proceed_to_shipping" = "Proceed to Shipping";
+"app_proceed_to_payment" = "Proceed to Payment";
+"app_review_order" = "Review Order";
+"app_you_selected" = "You selected";
+"app_items_in_your_cart" = "items in your cart";
+"app_proceed_to_pickup" = "Proceed to Pickup";
+"app_change" = "Change";
+"app_points_but_you_can_redeem" = "points but you can redeem";
+"app_go_to_cart" = "Go to Cart";
+"app_you_have_no_items_wishlist" = "You have no items in your wishlist";
+"app_ship_my_order" = "Ship My Order";
+"app_pickup_my_order" = "Pickup My Order";
+"app_select_shipping_method" = "Select Shipping Method";
+"app_shipping_not_available_msg" = "Product Is Not Available For Shipping";
+
+
+
+
+
+
+
+//ANDroid Match
+
+"app_view_more_info" = "View More Info";
+"app_fill_information" = "Fill infomation";
+"app_select_country" = "Select Country";
+"app_select_state" = "Select State";
+"app_by" = "By";
+"app_on" = "On";
+"app_configure_detail" = "Configure Details";
+"app_expire_on" = "Expire On";
+
+
+"app_choose_payment_method" = "Choose Payment Method";
+"app_add_new_card" = "Add new card";
+"app_no_card_added" = "No Card Added";
+"app_card_added_successfully" = "Card Added Successfully";
+"app_error_card_details" = "Please add card details";
+
+
+"app_card_details" = "Card Details";
+"app_select_address_type" = "Please select address type";
+"app_choose_pickup_address" = "Choose Pixkup Address";
+"app_time_slot" = "Time Slot";
+"app_schedule_pickup" = "Schedule Pickup";
+"app_show" = "Show";
+"app_remove_cart_item_label" = "Are you sure you want to remove this item from cart";
+
+
+"app_wishlist_create_new" = "Create new WishList";
+"app_error_enter_reward_points" = "Please enter reward points";
+"app_error_select_time_slot" = "Please select pickup time slot";
+"app_error_invalid_reward_points" = "Please enter valid reward points";
+"app_min_order_qty" = "Minium order purchase quanity"; //cart
+"app_digital_product_pickup_msg" = "Digital Product Is Not Available For Pickup"; //cart
+
+"app_transfer_details" = "Trnasfer Details"; //bank trnasfer
+"app_error_pickup_address_select" = "Please select pickup address";
+"app_billing_shipping_same_msg" = "Billing address same as Shipping address";
+"app_add_wishlist_msg" = "Add this item in following list"; // wishlist
+"app_saved_addresses" = "Saved Addresses";
+
+"app_not_avaialble" = "Not Avliable for your Location";
+"app_inclusive_tax" = "Inclusive All Taxes";
+"app_value" = "Value";
+"app_btn_select_payment" = "Select Payment";
+"app_btn_add_bank_transfer_details" = "Bank Transfer Details";
+
+"app_cart_pickup_error_msg" = "Some of your items are not available for pickup";
+"app_cart_shipping_error_msg" = "Some of your items are not available for shipping";
+"app_cart_pick_order" = "Pickup Entire Order";
+"app_cart_ship_order" = "Ship Entire Order";
+
+
+"app_move_to_fav" = "Move to Favorite";
+
+
+"app_move_to_wishlist" = "Move to WishList";
+"app_specification" = "Specification";
+"app_oops" = "OOPS!";
+"app_no_internet" = "NO INTERNET";
+"app_please_check_network_connection" = "Please check your network connection";
+"app_try_again" = "TRY AGAIN";
+"app_no_network_msg" = "No network connection available!";
+"app_unknown_error_msg" = "Bad server response received!";
+"app_somthing_wrong_msg" = "Somthing wrong on server! Please try again later.";
+"app_network_timeout_msg" = "Network response timeout";
+"app_internal_error_msg" = "Some internal error occured!";
+"app_unauthorised" = "Your session has been expired,\nPlease login again for authentication!";
+"app_canceled" = "Request Canceled!";
+"app_failed" = "Failed!";
+
+"app_terms_condition_and_privacy_policy_is_mandatory" = "Terms Condition And Privacy Policy Is Mandatory.";
+"app_verfication_msg" = "One Time Password (Verfication Code) will be sent as SMS to your number";
+"app_phone_number" = "Phone Number";
+"app_verify" = "Verify";
+"app_terms_service" = "By continuing, I agree to the Terms of Use & Privacy Policy";
+"app_other" = "Other";
+"app_work" = "Work";
+"app_questions" = "questions";
+"app_download_all" = "Download All";
+"app_unlimited" = "Unlimited";
+
+"app_shipping_by_other_method" = "Shipping By Other Method";
+"app_app_reached_download_limit" = "You have reached download limit.";
+"app_password_must_be_atleast_eight_characters_long_and_alphanumberic" = "Password Must Be Atleast Eight Characters Long And Alphanumeric";
+
+"app_not_accessible" = "Not Accessible";
+"app_open_settings" = "Open Setting";
+"app_choose_category" = "Choose Category";
+"app_select_category" = "Select Category";
+"app_select_brand" = "Select Brand";
+"app_please_select_the_category" = "Please select the category";
+"app_please_select_brand" = "Please select the brand";
+"app_payment_scuccess" = "Payment Success";
+"app_verify_otp" = "Verify OTP";
+"app_reset_password" = "Reset Password";
+"app_items_are_not_available_for_pickup" = "Items not available for Pickup";
+"app_items_are_not_available_for_pickup_ship_entire_order" = "Items not available for pickup ship entire order";
+"app_error" = "Error";
+"app_new_version" = "New Version";
+"app_later" = "Later";
+"app_error_saving_file" = "Error downloading file";
+"app_error_downloading_file" = "Error downloading file";
+
+"app_brands" = "Brands";
+"app_pay" = "Pay";
+"app_return_qty" = "Return Quantity";
+
+"app_account_delete" = "Delete My Account";
+"app_agree_Privacy"  =  "To Read The Policies Of Gdpr";
+"app_request_my_data"  =  "Request My Data ";
+"app_request_info"  = "Request System Owner To Get Your Account Information";
+"app_want_to_deleteAccount"    = "Do you want to delete account?";
+"app_request_data"            = "Request Data";
+
+"app_please_enter_your_new_phone_number_a_verification_code_will_be_sent_to_the_new_number" = "Please enter your new Phone number. A verification code will be sent to the new number";
+"app_Get_otp" = "Get Otp";
+"app_already_added_to_your_wishlist" = "Already Added To Your Wishlist.";
+
+"app_account_delete" = "Delete My Account";
+"app_agree_Privacy"  =  "To Read The Policies Of Gdpr";
+"app_request_my_data"  =  "Request My Data ";
+"app_request_info"  = "Request System Owner To Get Your Account Information";
+"app_want_to_deleteAccount"    = "Do you want to delete account?";
+"app_request_data"            = "Request Data";
+"app_your_email_will_not_change_until_you_verify_your_number" = "Your email will not change until you verify your number";
+"app_all_sign_in_options" = "All sign in options";
+"app_signin_to_your_yokart_account" = "Sign in to your Tajer - تاجر account";
+
+//new Labels
+"app_signin_with_facebook" = "Sign in with Facebook";
+"app_signin_with_google" = "Sign in with Google";
+"app_signin_with_apple" = "Sign in with Apple";
+"app_signin_with_instagram" = "Sign in with Instagram";
+"app_signin_with_email" = "Sign in with Email";
+
+"app_register_now" = "Register Now";
+"app_signin_to_your_yokart_account" = "Sign in to your Tajer - تاجر account";
+"app_all_sign_in_options" = "All sign in options";
+"app_signin_to_your_yokart_account" = "Sign in to your Tajer - تاجر account";
+"app_your_email_will_not_change_until_you_verify_your_number" = "Your email will not change until you verify your number";
+"app_please_enter_your_title" = "Please enter your title";
+"app_please_enter_your_description" = "Please enter your description";
+"app_signin_with_phone" = "Sign in with Phone";
+"app_phone_Length" = "Phone number length must be between 8 - 12 characters";
+
+"app_no_record_found" = "No Record Found"
+
+"app_deliver_to" = "Deliver to";
+
+
+"app_review_with_image"      = "مراجعة مع الصور";
+"app_view_all_reviews"       = "عرض جميع التقييمات";
+
+"app_join_us_sign_in" = "انضم إلينا/تسجيل الدخول";
+
+"app_tajer_Credits" = "ائتمانات التاجر";
+"app_wishlist" = "قائمة الرغبات";
+
+"app_its_great_to_see_you_again" = "من الرائع رؤيتك مرة أخرى";
+"app_reset_your_password" = "إعادة تعيين كلمة المرور الخاصة بك";
+"app_join" = "ينضم";
+"app_login_with" = "تسجيل الدخول مع";
+"app_don_t_you_have_an_account" = "ليس لديك حساب؟";
+"app_forgot_password?" = "هل نسيت كلمة السر؟";
+"app_let's_create_your_account" = "دعونا ننشئ حسابك";
+
+"app_deliver_all_products_together" = "تسليم جميع المنتجات معا";
+
+"app_not_available" = "غير متوفر";
+
+"app_saved_item" = "العنصر المحفوظ";
+"app_saved_items" = "العناصر المحفوظة";
+
+"app_coming_soon" = "قريباً";
+
+"app_please_enter_otp" = "الرجاء إدخال كلمة المرور لمرة واحدة";
+
+"app_warranty_exchange" = "سياسة الضمان والاستبدال والإرجاع";
+"app_manage_track" = "إدارة وتتبع";
+"app_active_requests" = "الطلبات النشطة";
+
+"app_Faqs" = "الأسئلة الشائعة";
+"app_version" = "إصدار";
+"app_its_great_to_see_you_again" = "من الرائع رؤيتك مرة أخرى";
+"app_lets_create_your_account" = "دعنا ننشئ حسابك";

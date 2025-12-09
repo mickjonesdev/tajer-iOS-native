@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19162" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19144"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="BlogCellXib" customModule="GardenEra" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="333" height="262"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="333" height="262"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ljv-Ac-2a2" customClass="MSBView" customModule="GardenEra" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="1" width="333" height="258"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="blog_image" translatesAutoresizingMaskIntoConstraints="NO" id="Wvk-qE-Tpy">
+                                <rect key="frame" x="0.0" y="0.0" width="333" height="150"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="150" id="467-7H-ldD"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Nike Success Story" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RTf-5P-mQ0">
+                                <rect key="frame" x="10" y="155" width="313" height="18"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZFb-VU-Zir">
+                                <rect key="frame" x="10" y="178" width="313" height="29"/>
+                                <string key="text">The Levi’s jeans can also be seen in the crowds throughout decades of activism in Europe. In a way it has itself become an iconoclast or a symbol of innovation</string>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aZM-1P-eeV">
+                                <rect key="frame" x="10" y="214" width="100" height="22"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="22" id="3UQ-dj-BeK"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="100" id="Q1f-ks-3xz"/>
+                                    <constraint firstAttribute="width" constant="100" id="Vke-PB-aOp"/>
+                                    <constraint firstAttribute="height" constant="22" id="sog-B6-UV8"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                                <state key="normal" title="  Explore">
+                                    <color key="titleColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </state>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="aZM-1P-eeV" firstAttribute="leading" secondItem="Ljv-Ac-2a2" secondAttribute="leading" constant="10" id="4pv-cz-zrO"/>
+                            <constraint firstAttribute="trailing" secondItem="ZFb-VU-Zir" secondAttribute="trailing" constant="10" id="A8K-zw-NMv"/>
+                            <constraint firstItem="RTf-5P-mQ0" firstAttribute="leading" secondItem="Ljv-Ac-2a2" secondAttribute="leading" constant="10" id="Fib-A6-20s"/>
+                            <constraint firstItem="RTf-5P-mQ0" firstAttribute="top" secondItem="Wvk-qE-Tpy" secondAttribute="bottom" constant="5" id="dh1-Qe-b3x"/>
+                            <constraint firstItem="ZFb-VU-Zir" firstAttribute="leading" secondItem="Ljv-Ac-2a2" secondAttribute="leading" constant="10" id="gi2-bG-vDh"/>
+                            <constraint firstItem="ZFb-VU-Zir" firstAttribute="top" secondItem="RTf-5P-mQ0" secondAttribute="bottom" constant="5" id="heB-Zv-U1J"/>
+                            <constraint firstItem="Wvk-qE-Tpy" firstAttribute="leading" secondItem="Ljv-Ac-2a2" secondAttribute="leading" id="n90-uu-p0H"/>
+                            <constraint firstAttribute="trailing" secondItem="RTf-5P-mQ0" secondAttribute="trailing" constant="10" id="r6j-Bh-CGO"/>
+                            <constraint firstItem="aZM-1P-eeV" firstAttribute="top" secondItem="ZFb-VU-Zir" secondAttribute="bottom" constant="7" id="uub-Cs-Lzg"/>
+                            <constraint firstAttribute="trailing" secondItem="Wvk-qE-Tpy" secondAttribute="trailing" id="v7G-zK-AMT"/>
+                            <constraint firstItem="Wvk-qE-Tpy" firstAttribute="top" secondItem="Ljv-Ac-2a2" secondAttribute="top" id="x9X-lK-Fhy"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="7"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="Ljv-Ac-2a2" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="1" id="AcD-01-ZoD"/>
+                <constraint firstItem="Ljv-Ac-2a2" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="eo7-Rm-Q0X"/>
+                <constraint firstAttribute="bottom" secondItem="Ljv-Ac-2a2" secondAttribute="bottom" constant="3" id="p1d-ia-pYO"/>
+                <constraint firstAttribute="trailing" secondItem="Ljv-Ac-2a2" secondAttribute="trailing" id="xZV-iG-xL6"/>
+            </constraints>
+            <size key="customSize" width="333" height="262"/>
+            <connections>
+                <outlet property="blogDescrption" destination="ZFb-VU-Zir" id="fqb-DH-bc2"/>
+                <outlet property="blogImage" destination="Wvk-qE-Tpy" id="nEY-WE-1RU"/>
+                <outlet property="blogTitle" destination="RTf-5P-mQ0" id="2zv-ax-RgX"/>
+                <outlet property="exploreBtn" destination="aZM-1P-eeV" id="4uV-jl-1kA"/>
+            </connections>
+            <point key="canvasLocation" x="-48.550724637681164" y="184.15178571428569"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="blog_image" width="360" height="202"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Bold.ttf">
+            <string>NunitoSans-Bold</string>
+        </array>
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="InternetConnectIssueView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <connections>
+                <outlet property="checkNetworkLbl" destination="UR9-xW-cwG" id="zig-VJ-Ozf"/>
+                <outlet property="imgView" destination="Dat-P1-ch7" id="UdG-r5-b7Z"/>
+                <outlet property="noNetworkHeaderLbl" destination="Chi-gl-Eb4" id="4bS-Xe-2je"/>
+                <outlet property="tryAgainBtn" destination="KXo-Do-JE5" id="zTw-6Z-4H1"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="InternetConnectIssueView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="dog" translatesAutoresizingMaskIntoConstraints="NO" id="Dat-P1-ch7">
+                    <rect key="frame" x="35" y="288" width="344" height="250"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="250" id="DQB-ZB-SDa"/>
+                    </constraints>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="OOPS!  NO INTERNET" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Chi-gl-Eb4">
+                    <rect key="frame" x="30" y="578" width="354" height="29"/>
+                    <fontDescription key="fontDescription" name="NunitoSans-Bold" family="Nunito Sans" pointSize="21"/>
+                    <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Please check your network connection." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UR9-xW-cwG">
+                    <rect key="frame" x="30" y="612" width="354" height="19.5"/>
+                    <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                    <color key="textColor" red="0.50196078430000002" green="0.50196078430000002" blue="0.50196078430000002" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KXo-Do-JE5" customClass="MSBButton" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                    <rect key="frame" x="30" y="782" width="354" height="45"/>
+                    <color key="backgroundColor" red="0.86666666670000003" green="0.90196078430000004" blue="0.92156862750000001" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="45" id="zkw-dp-bTX"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="16"/>
+                    <state key="normal" title="TRY AGAIN">
+                        <color key="titleColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="2"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </button>
+            </subviews>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="Dat-P1-ch7" firstAttribute="centerY" secondItem="vUN-kp-3ea" secondAttribute="centerY" constant="-40" id="14d-64-LUv"/>
+                <constraint firstItem="UR9-xW-cwG" firstAttribute="top" secondItem="Chi-gl-Eb4" secondAttribute="bottom" constant="5" id="2aM-20-Ra2"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="UR9-xW-cwG" secondAttribute="trailing" constant="30" id="4eT-un-E0j"/>
+                <constraint firstItem="Dat-P1-ch7" firstAttribute="centerX" secondItem="vUN-kp-3ea" secondAttribute="centerX" id="6Fk-if-Ksu"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="KXo-Do-JE5" secondAttribute="trailing" constant="30" id="9Mv-Eo-bAf"/>
+                <constraint firstItem="KXo-Do-JE5" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="30" id="BaM-wJ-s8m"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="Dat-P1-ch7" secondAttribute="trailing" constant="35" id="Ia8-pW-bf4"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="KXo-Do-JE5" secondAttribute="bottom" constant="35" id="SuV-jH-rZZ"/>
+                <constraint firstItem="UR9-xW-cwG" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="30" id="cuo-eW-Wtq"/>
+                <constraint firstItem="Chi-gl-Eb4" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="30" id="eQg-Cq-pOs"/>
+                <constraint firstItem="Dat-P1-ch7" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="35" id="ezT-eh-hjb"/>
+                <constraint firstItem="Chi-gl-Eb4" firstAttribute="top" secondItem="Dat-P1-ch7" secondAttribute="bottom" constant="40" id="ok1-f3-PnG"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="Chi-gl-Eb4" secondAttribute="trailing" constant="30" id="zqh-bg-UJA"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <point key="canvasLocation" x="131.8840579710145" y="153.34821428571428"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="dog" width="313" height="312.5"/>
+    </resources>
+</document>

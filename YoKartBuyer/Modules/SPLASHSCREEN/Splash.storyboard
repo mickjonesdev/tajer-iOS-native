@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="qfD-Kz-wUd">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Splash ScreenVC-->
+        <scene sceneID="W3B-eu-fIT">
+            <objects>
+                <viewController storyboardIdentifier="SplashScreenVC" id="qfD-Kz-wUd" customClass="SplashScreenVC" customModule="Yokart" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="4NS-Y0-v3q">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="feO-Bb-vgG">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="app_logo" translatesAutoresizingMaskIntoConstraints="NO" id="3KK-M9-5Xq">
+                                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                                    </imageView>
+                                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="HIR-L4-LNc">
+                                        <rect key="frame" x="182" y="806" width="50" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="50" id="drx-c4-n7K"/>
+                                            <constraint firstAttribute="height" constant="50" id="m7s-fY-JyF"/>
+                                        </constraints>
+                                        <color key="color" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </activityIndicatorView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="3KK-M9-5Xq" firstAttribute="top" secondItem="feO-Bb-vgG" secondAttribute="top" id="A8t-8K-fhj"/>
+                                    <constraint firstItem="HIR-L4-LNc" firstAttribute="centerX" secondItem="feO-Bb-vgG" secondAttribute="centerX" id="D0a-3R-G7a"/>
+                                    <constraint firstItem="3KK-M9-5Xq" firstAttribute="leading" secondItem="feO-Bb-vgG" secondAttribute="leading" id="aAf-LN-BLg"/>
+                                    <constraint firstAttribute="trailing" secondItem="3KK-M9-5Xq" secondAttribute="trailing" id="ihv-Zh-xh6"/>
+                                    <constraint firstAttribute="bottom" secondItem="HIR-L4-LNc" secondAttribute="bottom" constant="40" id="qQY-56-XqH"/>
+                                    <constraint firstAttribute="bottom" secondItem="3KK-M9-5Xq" secondAttribute="bottom" id="u1P-YM-f3Q"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="336-sr-5ty"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="336-sr-5ty" firstAttribute="trailing" secondItem="feO-Bb-vgG" secondAttribute="trailing" id="7Xz-uZ-g51"/>
+                            <constraint firstItem="feO-Bb-vgG" firstAttribute="leading" secondItem="336-sr-5ty" secondAttribute="leading" id="GMG-02-EQe"/>
+                            <constraint firstAttribute="bottom" secondItem="feO-Bb-vgG" secondAttribute="bottom" id="S0L-mC-Y87"/>
+                            <constraint firstItem="feO-Bb-vgG" firstAttribute="top" secondItem="4NS-Y0-v3q" secondAttribute="top" id="rZl-if-HNU"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="appLogo" destination="3KK-M9-5Xq" id="dHe-Je-E0t"/>
+                        <outlet property="bagroundView" destination="feO-Bb-vgG" id="GB6-7Z-R7I"/>
+                        <outlet property="indicator" destination="HIR-L4-LNc" id="e3c-Lz-biA"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="76Y-hb-pKc" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-4.3478260869565224" y="164.73214285714286"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="app_logo" width="360" height="640"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

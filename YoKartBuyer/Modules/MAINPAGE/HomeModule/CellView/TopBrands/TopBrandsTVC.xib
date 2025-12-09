@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="250" id="oUP-5v-ruY" customClass="TopBrandsTVC" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="378" height="250"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="oUP-5v-ruY" id="9GE-qb-6yx">
+                <rect key="frame" x="0.0" y="0.0" width="378" height="250"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="K1E-uo-bhW">
+                        <rect key="frame" x="10" y="0.0" width="358" height="247"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="0.0" id="5Ne-FC-1ga">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="8" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                    <pageControl hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="3" translatesAutoresizingMaskIntoConstraints="NO" id="mdv-zT-exW">
+                        <rect key="frame" x="129" y="215" width="120" height="35"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="120" id="8CR-Zz-OFm"/>
+                            <constraint firstAttribute="height" constant="35" id="Hyh-gg-sTw"/>
+                        </constraints>
+                        <color key="pageIndicatorTintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="currentPageIndicatorTintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </pageControl>
+                    <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Qm8-1J-f6C" customClass="JXPageControlLine" customModule="JXPageControl">
+                        <rect key="frame" x="10" y="250" width="358" height="0.0"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" id="hZn-xI-zaa"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="size" keyPath="indicatorSize">
+                                <size key="value" width="30" height="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="columnSpacing">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.93333333730000001" green="0.93333333730000001" blue="0.93333333730000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="K1E-uo-bhW" secondAttribute="trailing" constant="10" id="4nb-Kx-DIJ"/>
+                    <constraint firstItem="mdv-zT-exW" firstAttribute="bottom" secondItem="Qm8-1J-f6C" secondAttribute="bottom" id="6VG-8o-mPZ"/>
+                    <constraint firstItem="K1E-uo-bhW" firstAttribute="leading" secondItem="9GE-qb-6yx" secondAttribute="leading" constant="10" id="8PP-pX-EmT"/>
+                    <constraint firstItem="K1E-uo-bhW" firstAttribute="top" secondItem="9GE-qb-6yx" secondAttribute="top" id="AH2-el-njU"/>
+                    <constraint firstItem="Qm8-1J-f6C" firstAttribute="leading" secondItem="9GE-qb-6yx" secondAttribute="leading" constant="10" id="CQe-B1-Ra8"/>
+                    <constraint firstItem="Qm8-1J-f6C" firstAttribute="top" secondItem="K1E-uo-bhW" secondAttribute="bottom" constant="3" id="GhL-zR-7Cw"/>
+                    <constraint firstAttribute="bottom" secondItem="Qm8-1J-f6C" secondAttribute="bottom" id="TqI-MH-IT9"/>
+                    <constraint firstItem="mdv-zT-exW" firstAttribute="centerX" secondItem="Qm8-1J-f6C" secondAttribute="centerX" id="lu2-hw-im1"/>
+                    <constraint firstAttribute="trailing" secondItem="Qm8-1J-f6C" secondAttribute="trailing" constant="10" id="nQ4-aw-mbT"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="QPv-fE-xvU"/>
+            <connections>
+                <outlet property="pageControl" destination="mdv-zT-exW" id="hNS-7z-f5p"/>
+                <outlet property="pageControlView" destination="Qm8-1J-f6C" id="Jyh-A4-dfo"/>
+                <outlet property="sliderCollectionView" destination="K1E-uo-bhW" id="PTL-Di-Fby"/>
+            </connections>
+            <point key="canvasLocation" x="231.8840579710145" y="227.00892857142856"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

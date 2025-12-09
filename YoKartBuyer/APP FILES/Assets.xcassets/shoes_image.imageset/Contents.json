@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "idiom" : "universal",
+      "filename" : "run-dashride-xtreme-ss18-8-reebok-navy-neon-gren-original-imaf3dd3zaysmgag.png",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "run-dashride-xtreme-ss18-8-reebok-navy-neon-gren-original-imaf3dd3zaysmgag@2x.png",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "filename" : "run-dashride-xtreme-ss18-8-reebok-navy-neon-gren-original-imaf3dd3zaysmgag@3x.png",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "version" : 1,
+    "author" : "xcode"
+  }
+}

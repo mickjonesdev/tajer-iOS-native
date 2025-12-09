@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Bold.ttf">
+            <string>NunitoSans-Bold</string>
+        </array>
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MapProductsList" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <connections>
+                <outlet property="btnFavourite" destination="R93-Uv-n4R" id="xP7-h8-pqK"/>
+                <outlet property="cardView" destination="4Lo-CL-gaN" id="xIb-pd-fTH"/>
+                <outlet property="lblCombinePrice" destination="6NB-oD-gd4" id="rGs-3h-gPT"/>
+                <outlet property="lblProductCat" destination="HOf-Uf-472" id="KYi-If-D0s"/>
+                <outlet property="lblProductName" destination="HyC-qx-Je9" id="6Oc-sL-8kw"/>
+                <outlet property="productImgView" destination="FKa-EG-EBO" id="9Ig-va-rhU"/>
+                <outlet property="vwContent" destination="iN0-l3-epB" id="nHF-qb-177"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="410" height="135"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4Lo-CL-gaN" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                    <rect key="frame" x="12" y="8" width="386" height="119"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jacket" translatesAutoresizingMaskIntoConstraints="NO" id="FKa-EG-EBO" customClass="MSBImageView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                            <rect key="frame" x="12" y="12" width="75" height="85"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="75" id="gPv-Ua-ees"/>
+                                <constraint firstAttribute="height" constant="85" id="rmC-mK-bHT"/>
+                            </constraints>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                    <real key="value" value="6"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </imageView>
+                        <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Nike Men Shirt Grey Chec" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HyC-qx-Je9">
+                            <rect key="frame" x="99" y="39" width="219" height="22"/>
+                            <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="16"/>
+                            <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="252" horizontalCompressionResistancePriority="752" verticalCompressionResistancePriority="751" text="$50.90" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="6NB-oD-gd4">
+                            <rect key="frame" x="99" y="71" width="271" height="24"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="24" id="WKe-Oh-pMz"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="NunitoSans-Bold" family="Nunito Sans" pointSize="16"/>
+                            <color key="textColor" red="0.25098039220000001" green="0.70196078429999997" blue="0.21176470589999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="R93-Uv-n4R">
+                            <rect key="frame" x="326" y="2" width="44" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="44" id="oQb-ls-iT7"/>
+                                <constraint firstAttribute="width" constant="44" id="spg-4Y-8Tq"/>
+                            </constraints>
+                            <state key="normal" image="add_fav"/>
+                            <connections>
+                                <action selector="btnFavouriteAction:" destination="-1" eventType="touchUpInside" id="sGn-jY-46T"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Nike Men Shirt Grey Chec" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HOf-Uf-472">
+                            <rect key="frame" x="99" y="12" width="219" height="22"/>
+                            <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="16"/>
+                            <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="R93-Uv-n4R" secondAttribute="trailing" constant="16" id="233-EZ-RAJ"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="FKa-EG-EBO" secondAttribute="bottom" constant="12" id="3iW-d7-pmy"/>
+                        <constraint firstItem="6NB-oD-gd4" firstAttribute="leading" secondItem="HyC-qx-Je9" secondAttribute="leading" id="A8e-1N-tcL"/>
+                        <constraint firstItem="FKa-EG-EBO" firstAttribute="leading" secondItem="4Lo-CL-gaN" secondAttribute="leading" constant="12" id="QXi-8c-hEh"/>
+                        <constraint firstItem="6NB-oD-gd4" firstAttribute="top" secondItem="HyC-qx-Je9" secondAttribute="bottom" constant="10" id="Qtr-pb-h5i"/>
+                        <constraint firstItem="FKa-EG-EBO" firstAttribute="top" secondItem="4Lo-CL-gaN" secondAttribute="top" constant="12" id="Y6o-ZX-dEf"/>
+                        <constraint firstItem="6NB-oD-gd4" firstAttribute="trailing" secondItem="R93-Uv-n4R" secondAttribute="trailing" id="Z9V-lr-HkA"/>
+                        <constraint firstItem="HyC-qx-Je9" firstAttribute="leading" secondItem="FKa-EG-EBO" secondAttribute="trailing" constant="12" id="cDp-Ga-wH5"/>
+                        <constraint firstItem="HyC-qx-Je9" firstAttribute="top" secondItem="HOf-Uf-472" secondAttribute="bottom" constant="5" id="dBS-yw-6bv"/>
+                        <constraint firstItem="HOf-Uf-472" firstAttribute="trailing" secondItem="HyC-qx-Je9" secondAttribute="trailing" id="gVm-to-7vl"/>
+                        <constraint firstItem="R93-Uv-n4R" firstAttribute="top" secondItem="FKa-EG-EBO" secondAttribute="top" constant="-10" id="kS6-Fd-D2J"/>
+                        <constraint firstItem="HOf-Uf-472" firstAttribute="leading" secondItem="FKa-EG-EBO" secondAttribute="trailing" constant="12" id="oie-yg-9FP"/>
+                        <constraint firstItem="HOf-Uf-472" firstAttribute="top" secondItem="FKa-EG-EBO" secondAttribute="top" id="puW-2L-vGJ"/>
+                        <constraint firstItem="R93-Uv-n4R" firstAttribute="leading" secondItem="HyC-qx-Je9" secondAttribute="trailing" constant="8" symbolic="YES" id="qaA-dU-tgN"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="10"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="4Lo-CL-gaN" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="12" id="IPr-36-bT8"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="4Lo-CL-gaN" secondAttribute="bottom" constant="8" id="Vaa-1x-RCH"/>
+                <constraint firstAttribute="trailing" secondItem="4Lo-CL-gaN" secondAttribute="trailing" constant="12" id="nSM-t1-0PY"/>
+                <constraint firstItem="4Lo-CL-gaN" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="8" id="tHH-XT-9nY"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="257.97101449275362" y="-123.54910714285714"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="FKa-EG-EBO">
+            <size key="intrinsicContentSize" width="540" height="720"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="add_fav" width="25" height="25"/>
+        <image name="jacket" width="540" height="720"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

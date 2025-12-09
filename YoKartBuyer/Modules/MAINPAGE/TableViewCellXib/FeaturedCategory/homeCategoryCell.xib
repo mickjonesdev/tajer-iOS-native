@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="homeCategoryCell" customModule="YoKartBuyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="128" height="197"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="128" height="197"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hfD-QI-xaI" customClass="MSBView" customModule="YoKartBuyer" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="4" width="128" height="190"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="shoes" translatesAutoresizingMaskIntoConstraints="NO" id="VxV-ot-eLg" customClass="MSBImageView" customModule="YoKartBuyer" customModuleProvider="target">
+                                <rect key="frame" x="2" y="2" width="124" height="130"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="130" id="s1D-dy-Icq"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                        <color key="value" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fashion" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LHI-Yg-vsq">
+                                <rect key="frame" x="5" y="139" width="118" height="16"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="VxV-ot-eLg" firstAttribute="top" secondItem="hfD-QI-xaI" secondAttribute="top" constant="2" id="NKy-jb-zSV"/>
+                            <constraint firstItem="LHI-Yg-vsq" firstAttribute="leading" secondItem="hfD-QI-xaI" secondAttribute="leading" constant="5" id="cRt-qV-k4L"/>
+                            <constraint firstItem="VxV-ot-eLg" firstAttribute="leading" secondItem="hfD-QI-xaI" secondAttribute="leading" constant="2" id="hSs-ON-C6y"/>
+                            <constraint firstItem="LHI-Yg-vsq" firstAttribute="top" secondItem="VxV-ot-eLg" secondAttribute="bottom" constant="7" id="pEV-tQ-l6T"/>
+                            <constraint firstAttribute="trailing" secondItem="LHI-Yg-vsq" secondAttribute="trailing" constant="5" id="qMu-QN-qA3"/>
+                            <constraint firstAttribute="trailing" secondItem="VxV-ot-eLg" secondAttribute="trailing" constant="2" id="yly-aU-OCw"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="hfD-QI-xaI" secondAttribute="bottom" constant="3" id="FW3-bf-A3l"/>
+                <constraint firstAttribute="trailing" secondItem="hfD-QI-xaI" secondAttribute="trailing" id="IIj-5Z-7Iv"/>
+                <constraint firstItem="hfD-QI-xaI" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="4" id="Szc-DE-GhU"/>
+                <constraint firstItem="hfD-QI-xaI" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="sMA-yX-Ap2"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <size key="customSize" width="128" height="197"/>
+            <connections>
+                <outlet property="categoryImage" destination="VxV-ot-eLg" id="OKa-di-lzl"/>
+                <outlet property="categoryName" destination="LHI-Yg-vsq" id="Ms6-4s-wGi"/>
+            </connections>
+            <point key="canvasLocation" x="246.37681159420291" y="202.56696428571428"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="shoes" width="360" height="360"/>
+    </resources>
+</document>

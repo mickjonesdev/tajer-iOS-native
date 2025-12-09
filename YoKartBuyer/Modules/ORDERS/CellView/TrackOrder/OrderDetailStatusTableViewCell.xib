@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="104" id="KGk-i7-Jjw" customClass="OrderDetailStatusTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="463" height="104"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="463" height="104"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vSh-T6-mCV" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="15" y="10" width="433" height="93"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="253" text="Order Status" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y6e-Ls-lbP">
+                                <rect key="frame" x="15" y="5" width="383" height="19.5"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="expand_arrow" translatesAutoresizingMaskIntoConstraints="NO" id="bTm-Az-Qy6">
+                                <rect key="frame" x="408" y="10" width="10" height="10"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="10" id="PSs-ks-O14"/>
+                                    <constraint firstAttribute="height" constant="10" id="XoV-Ot-lkS"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QPr-W9-NDh" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="15" y="36.5" width="16" height="16"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_small_white_tick" translatesAutoresizingMaskIntoConstraints="NO" id="lqk-Ob-g9O">
+                                        <rect key="frame" x="3" y="3" width="10" height="10"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.25098039220000001" green="0.70196078429999997" blue="0.21176470589999999" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="16" id="T2S-lq-dJV"/>
+                                    <constraint firstAttribute="bottom" secondItem="lqk-Ob-g9O" secondAttribute="bottom" constant="3" id="TsM-3b-UCG"/>
+                                    <constraint firstItem="lqk-Ob-g9O" firstAttribute="leading" secondItem="QPr-W9-NDh" secondAttribute="leading" constant="3" id="bIl-b6-Ojt"/>
+                                    <constraint firstAttribute="height" constant="16" id="bhl-fZ-swI"/>
+                                    <constraint firstAttribute="trailing" secondItem="lqk-Ob-g9O" secondAttribute="trailing" constant="3" id="kOk-bW-UQ5"/>
+                                    <constraint firstItem="lqk-Ob-g9O" firstAttribute="top" secondItem="QPr-W9-NDh" secondAttribute="top" constant="3" id="sr3-74-zjT"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Shipped" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="obw-Bi-oej">
+                                <rect key="frame" x="41" y="34" width="377" height="21"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="15"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="253" text="03-Apr-2023,12:00:00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="btT-vQ-904">
+                                <rect key="frame" x="41" y="60" width="377" height="19.5"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="btT-vQ-904" secondAttribute="bottom" constant="13.5" id="0Xt-WS-rPw"/>
+                            <constraint firstItem="Y6e-Ls-lbP" firstAttribute="leading" secondItem="vSh-T6-mCV" secondAttribute="leading" constant="15" id="3I5-eo-Wtg"/>
+                            <constraint firstAttribute="trailing" secondItem="obw-Bi-oej" secondAttribute="trailing" constant="15" id="7Ap-4D-Lhl"/>
+                            <constraint firstItem="QPr-W9-NDh" firstAttribute="top" secondItem="Y6e-Ls-lbP" secondAttribute="bottom" constant="12" id="Df2-GL-ndY"/>
+                            <constraint firstItem="btT-vQ-904" firstAttribute="top" secondItem="obw-Bi-oej" secondAttribute="bottom" constant="5" id="GFQ-0N-bl7"/>
+                            <constraint firstItem="bTm-Az-Qy6" firstAttribute="leading" secondItem="Y6e-Ls-lbP" secondAttribute="trailing" constant="10" id="LQH-aa-3N2"/>
+                            <constraint firstAttribute="trailing" secondItem="bTm-Az-Qy6" secondAttribute="trailing" constant="15" id="OBg-WX-QQP"/>
+                            <constraint firstItem="btT-vQ-904" firstAttribute="trailing" secondItem="obw-Bi-oej" secondAttribute="trailing" id="QD5-aY-3Gp"/>
+                            <constraint firstItem="QPr-W9-NDh" firstAttribute="leading" secondItem="Y6e-Ls-lbP" secondAttribute="leading" id="X98-z1-5oB"/>
+                            <constraint firstItem="obw-Bi-oej" firstAttribute="leading" secondItem="QPr-W9-NDh" secondAttribute="trailing" constant="10" id="a8x-80-6GF"/>
+                            <constraint firstItem="obw-Bi-oej" firstAttribute="centerY" secondItem="QPr-W9-NDh" secondAttribute="centerY" id="aYi-Zw-VW4"/>
+                            <constraint firstItem="btT-vQ-904" firstAttribute="leading" secondItem="obw-Bi-oej" secondAttribute="leading" id="l9d-E1-L6G"/>
+                            <constraint firstItem="bTm-Az-Qy6" firstAttribute="centerY" secondItem="Y6e-Ls-lbP" secondAttribute="centerY" id="vAf-xu-cmb"/>
+                            <constraint firstItem="Y6e-Ls-lbP" firstAttribute="top" secondItem="vSh-T6-mCV" secondAttribute="top" constant="5" id="viz-IP-8F0"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints>
+                    <constraint firstItem="vSh-T6-mCV" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="JGn-zU-PXf"/>
+                    <constraint firstAttribute="bottom" secondItem="vSh-T6-mCV" secondAttribute="bottom" constant="1" id="Slx-5c-iKA"/>
+                    <constraint firstItem="vSh-T6-mCV" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="UmV-SP-zeF"/>
+                    <constraint firstAttribute="trailing" secondItem="vSh-T6-mCV" secondAttribute="trailing" constant="15" id="cOg-9X-LTG"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="lblDate" destination="btT-vQ-904" id="eM9-ts-k4y"/>
+                <outlet property="orderstatusKeyLbl" destination="Y6e-Ls-lbP" id="S4V-AH-Reg"/>
+                <outlet property="statusIndicateview" destination="QPr-W9-NDh" id="P6f-Jw-HxA"/>
+                <outlet property="statusValueLbl" destination="obw-Bi-oej" id="CPB-AS-D9I"/>
+            </connections>
+            <point key="canvasLocation" x="29.710144927536234" y="164.0625"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="expand_arrow" width="7.5" height="12"/>
+        <image name="ic_small_white_tick" width="10" height="7.5"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

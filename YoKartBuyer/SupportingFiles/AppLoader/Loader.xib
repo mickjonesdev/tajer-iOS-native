@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14113" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14088"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="Loader" customModule="YoYummBuyer" customModuleProvider="target">
+            <connections>
+                <outlet property="blurView" destination="e2N-Lw-4Yo" id="rrq-n6-b1z"/>
+                <outlet property="loader" destination="vUL-6a-GwJ" id="6oE-Bm-qPH"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <visualEffectView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e2N-Lw-4Yo">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                    <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="r4G-e9-75k">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" animating="YES" style="whiteLarge" translatesAutoresizingMaskIntoConstraints="NO" id="vUL-6a-GwJ">
+                                <rect key="frame" x="169" y="315" width="37" height="37"/>
+                                <color key="color" red="1" green="0.30196078431372547" blue="0.41568627450980389" alpha="1" colorSpace="calibratedRGB"/>
+                            </activityIndicatorView>
+                        </subviews>
+                        <constraints>
+                            <constraint firstItem="vUL-6a-GwJ" firstAttribute="centerY" secondItem="r4G-e9-75k" secondAttribute="centerY" id="dWD-7g-ksk"/>
+                            <constraint firstItem="vUL-6a-GwJ" firstAttribute="centerX" secondItem="r4G-e9-75k" secondAttribute="centerX" id="wqH-gj-oe2"/>
+                        </constraints>
+                    </view>
+                    <blurEffect style="light"/>
+                </visualEffectView>
+            </subviews>
+            <constraints>
+                <constraint firstItem="e2N-Lw-4Yo" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="3ua-aB-963"/>
+                <constraint firstAttribute="bottom" secondItem="e2N-Lw-4Yo" secondAttribute="bottom" id="BTV-AT-aVS"/>
+                <constraint firstItem="e2N-Lw-4Yo" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Y7B-gG-f7Q"/>
+                <constraint firstAttribute="trailing" secondItem="e2N-Lw-4Yo" secondAttribute="trailing" id="xfV-VE-L9n"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+        </view>
+    </objects>
+</document>

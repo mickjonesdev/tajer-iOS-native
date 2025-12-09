@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Roboto-Regular_0.ttf">
+            <string>Roboto-Regular</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <!--PrivacyVC-->
+        <scene sceneID="S5s-aF-JqZ">
+            <objects>
+                <viewController storyboardIdentifier="PrivacyVC" id="2z2-hM-sLW" customClass="PrivacyVC" customModule="YoKartBuyer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zRt-ke-thk">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="Ahj-bk-mtQ">
+                                <rect key="frame" x="25" y="69" width="364" height="753"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="Roboto-Regular" family="Roboto" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="523-va-GKw" firstAttribute="trailing" secondItem="Ahj-bk-mtQ" secondAttribute="trailing" constant="25" id="B6n-Hv-qk0"/>
+                            <constraint firstItem="Ahj-bk-mtQ" firstAttribute="leading" secondItem="523-va-GKw" secondAttribute="leading" constant="25" id="ELi-HS-xVz"/>
+                            <constraint firstItem="523-va-GKw" firstAttribute="bottom" secondItem="Ahj-bk-mtQ" secondAttribute="bottom" constant="40" id="OYT-8n-Ey8"/>
+                            <constraint firstItem="Ahj-bk-mtQ" firstAttribute="top" secondItem="523-va-GKw" secondAttribute="top" constant="25" id="mtS-JW-JAb"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="523-va-GKw"/>
+                    </view>
+                    <connections>
+                        <outlet property="privacyTxtview" destination="Ahj-bk-mtQ" id="3ma-sM-Pix"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fUM-7T-aAY" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-142.02898550724638" y="178.79464285714286"/>
+        </scene>
+    </scenes>
+</document>

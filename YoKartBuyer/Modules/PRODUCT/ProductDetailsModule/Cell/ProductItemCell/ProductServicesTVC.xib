@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="36" id="KGk-i7-Jjw" customClass="ProductServicesTVC" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="363" height="36"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="363" height="36"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fxI-dL-Yv1">
+                        <rect key="frame" x="0.0" y="0.0" width="363" height="36"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="cash-stack" translatesAutoresizingMaskIntoConstraints="NO" id="7Vv-Eg-6v7">
+                                <rect key="frame" x="20" y="8" width="20" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="Gdh-qG-uWp"/>
+                                    <constraint firstAttribute="height" constant="20" id="XBZ-Lk-YGh"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cash on Delivery Available" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="E96-4r-3S7">
+                                <rect key="frame" x="48" y="7.5" width="295" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="E96-4r-3S7" secondAttribute="trailing" constant="20" id="FMT-39-1EL"/>
+                            <constraint firstItem="E96-4r-3S7" firstAttribute="centerY" secondItem="7Vv-Eg-6v7" secondAttribute="centerY" id="H06-2W-6Lv"/>
+                            <constraint firstItem="7Vv-Eg-6v7" firstAttribute="centerY" secondItem="fxI-dL-Yv1" secondAttribute="centerY" id="cbK-ys-TRF"/>
+                            <constraint firstItem="E96-4r-3S7" firstAttribute="leading" secondItem="7Vv-Eg-6v7" secondAttribute="trailing" constant="8" id="k1I-Lo-tH7"/>
+                            <constraint firstItem="7Vv-Eg-6v7" firstAttribute="leading" secondItem="fxI-dL-Yv1" secondAttribute="leading" constant="20" id="uBe-1V-rKa"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="fxI-dL-Yv1" secondAttribute="bottom" id="8ao-h6-bWu"/>
+                    <constraint firstItem="fxI-dL-Yv1" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="FAJ-RQ-1Ja"/>
+                    <constraint firstAttribute="trailing" secondItem="fxI-dL-Yv1" secondAttribute="trailing" id="bjJ-g8-ToF"/>
+                    <constraint firstItem="fxI-dL-Yv1" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="eY1-VW-lQx"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="imgVwService" destination="7Vv-Eg-6v7" id="utf-ZW-5wU"/>
+                <outlet property="lblServiceTitle" destination="E96-4r-3S7" id="wEB-Ow-cC7"/>
+            </connections>
+            <point key="canvasLocation" x="163.04347826086959" y="55.580357142857139"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="cash-stack" width="16" height="12"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

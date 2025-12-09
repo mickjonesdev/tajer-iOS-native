@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="UserEditPhoneCell" rowHeight="322" id="KGk-i7-Jjw" customClass="UserEditPhoneCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="319" height="322"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="319" height="322"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="p5c-Im-9J9">
+                        <rect key="frame" x="15" y="10" width="289" height="297"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Nvy-sB-Slo" customClass="CustomPhoneNumberField" customModule="Tajer___تاجر" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="289" height="135"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="e7q-rc-wRf">
+                                <rect key="frame" x="0.0" y="135" width="289" height="162"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Phone *" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PVX-20-9R0">
+                                        <rect key="frame" x="0.0" y="0.0" width="289" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="jg8-tw-0Uw"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                        <color key="textColor" systemColor="darkTextColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="7gF-XE-aQx">
+                                        <rect key="frame" x="0.0" y="40" width="289" height="62"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="J4j-da-Zpp" customClass="MSBView" customModule="Tajer___تاجر" customModuleProvider="target">
+                                                <rect key="frame" x="0.0" y="0.0" width="289" height="62"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="Zs1-Xu-hsK">
+                                                        <rect key="frame" x="10" y="0.0" width="269" height="62"/>
+                                                        <subviews>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="8QW-cl-hHH">
+                                                                <rect key="frame" x="0.0" y="18.5" width="76.5" height="25"/>
+                                                                <subviews>
+                                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iAJ-3q-14a">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="41.5" height="25"/>
+                                                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                        <nil key="textColor"/>
+                                                                        <nil key="highlightedColor"/>
+                                                                    </label>
+                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Onr-2r-eBr">
+                                                                        <rect key="frame" x="46.5" y="0.0" width="30" height="25"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="width" constant="30" id="Fvf-o0-5ae"/>
+                                                                            <constraint firstAttribute="height" constant="25" id="rYc-o5-yRg"/>
+                                                                        </constraints>
+                                                                    </imageView>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="jBw-BX-HbR">
+                                                                <rect key="frame" x="86.5" y="0.0" width="182.5" height="62"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="62" id="uzn-nW-0ud"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                <textInputTraits key="textInputTraits" keyboardType="phonePad"/>
+                                                            </textField>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="Zs1-Xu-hsK" firstAttribute="top" secondItem="J4j-da-Zpp" secondAttribute="top" id="3ug-MH-mY7"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Zs1-Xu-hsK" secondAttribute="bottom" id="Nvo-eL-1Sb"/>
+                                                    <constraint firstItem="Zs1-Xu-hsK" firstAttribute="leading" secondItem="J4j-da-Zpp" secondAttribute="leading" constant="10" id="U1e-qD-YKz"/>
+                                                    <constraint firstAttribute="trailing" secondItem="Zs1-Xu-hsK" secondAttribute="trailing" constant="10" id="UNT-xx-f1O"/>
+                                                    <constraint firstAttribute="height" constant="62" id="kiw-q8-bAU"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                        <real key="value" value="15"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                                        <real key="value" value="1"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                    <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                                        <color key="value" systemColor="systemGray2Color"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gUa-22-SRo" customClass="MSBButton" customModule="Tajer___تاجر" customModuleProvider="target">
+                                                <rect key="frame" x="289" y="0.0" width="0.0" height="62"/>
+                                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Verify Now"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                        <real key="value" value="25"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="verifyBtnTap:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="brI-vB-dQ6"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Y1-SR-Uni">
+                                        <rect key="frame" x="0.0" y="112" width="289" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" id="NLs-7A-8Hb"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                        <color key="textColor" systemColor="darkTextColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                    </stackView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CUh-tE-DEf" customClass="MSBButton" customModule="Tajer___تاجر" customModuleProvider="target">
+                        <rect key="frame" x="25" y="203.5" width="76.5" height="25"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="25"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                        <connections>
+                            <action selector="countryBtnAct:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="T01-fV-70b"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="p5c-Im-9J9" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="1qm-v5-ap8"/>
+                    <constraint firstItem="CUh-tE-DEf" firstAttribute="leading" secondItem="8QW-cl-hHH" secondAttribute="leading" id="5ud-Xo-EGb"/>
+                    <constraint firstAttribute="bottom" secondItem="p5c-Im-9J9" secondAttribute="bottom" constant="15" id="CHH-Lo-PP9"/>
+                    <constraint firstItem="CUh-tE-DEf" firstAttribute="bottom" secondItem="8QW-cl-hHH" secondAttribute="bottom" id="EJM-Zq-v2t"/>
+                    <constraint firstItem="CUh-tE-DEf" firstAttribute="trailing" secondItem="8QW-cl-hHH" secondAttribute="trailing" id="IWL-ZQ-B91"/>
+                    <constraint firstItem="CUh-tE-DEf" firstAttribute="top" secondItem="8QW-cl-hHH" secondAttribute="top" id="LXg-Qy-HV2"/>
+                    <constraint firstItem="p5c-Im-9J9" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="Z68-tw-9uy"/>
+                    <constraint firstAttribute="trailing" secondItem="p5c-Im-9J9" secondAttribute="trailing" constant="15" id="ZaB-XI-4BX"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="countryCodeLbl" destination="iAJ-3q-14a" id="PNL-h8-Cvs"/>
+                <outlet property="countryImage" destination="Onr-2r-eBr" id="FJL-bp-5XL"/>
+                <outlet property="customNumberView" destination="Nvy-sB-Slo" id="IXB-0T-jWt"/>
+                <outlet property="phoneAlertLbl" destination="4Y1-SR-Uni" id="xVX-p0-FO2"/>
+                <outlet property="phoneStack" destination="e7q-rc-wRf" id="ZdO-C8-vcS"/>
+                <outlet property="phoneTF" destination="jBw-BX-HbR" id="pZ7-OX-5UL"/>
+                <outlet property="phoneTitle" destination="PVX-20-9R0" id="ivm-u2-q5d"/>
+                <outlet property="phoneView" destination="J4j-da-Zpp" id="o0T-TH-WLi"/>
+                <outlet property="verifyBtn" destination="gUa-22-SRo" id="CUN-x3-jjc"/>
+            </connections>
+            <point key="canvasLocation" x="-221.01449275362322" y="181.47321428571428"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="darkTextColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294120000001" green="0.68235294120000001" blue="0.69803921570000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

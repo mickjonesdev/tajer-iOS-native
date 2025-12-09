@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="NewCollectionViewCell" id="gTV-IL-0wX" customClass="NewCollectionViewCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="155" height="133"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="155" height="133"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ol2-3D-6rK">
+                        <rect key="frame" x="0.0" y="0.0" width="155" height="133"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_shop_linkedin" translatesAutoresizingMaskIntoConstraints="NO" id="HNw-zE-3kK">
+                                <rect key="frame" x="52.666666666666657" y="12" width="50" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="HhZ-zE-KGz"/>
+                                    <constraint firstAttribute="width" constant="50" id="fbi-LE-cia"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Trending Now" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LcI-rz-MHt">
+                                <rect key="frame" x="5" y="72" width="145" height="44.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="LcI-rz-MHt" firstAttribute="centerX" secondItem="HNw-zE-3kK" secondAttribute="centerX" id="88N-3N-hzD"/>
+                            <constraint firstItem="HNw-zE-3kK" firstAttribute="top" secondItem="Ol2-3D-6rK" secondAttribute="top" constant="12" id="UZS-vA-Gt7"/>
+                            <constraint firstAttribute="bottom" secondItem="LcI-rz-MHt" secondAttribute="bottom" constant="16.666666666666671" id="V7q-hL-Xka"/>
+                            <constraint firstItem="LcI-rz-MHt" firstAttribute="top" secondItem="HNw-zE-3kK" secondAttribute="bottom" constant="10" id="hAL-Dm-1I7"/>
+                            <constraint firstItem="LcI-rz-MHt" firstAttribute="leading" secondItem="Ol2-3D-6rK" secondAttribute="leading" constant="5" id="mWl-Vm-p1R"/>
+                            <constraint firstAttribute="trailing" secondItem="LcI-rz-MHt" secondAttribute="trailing" constant="5" id="zY9-0c-El9"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Ol2-3D-6rK" secondAttribute="trailing" id="927-fJ-Vfp"/>
+                <constraint firstItem="Ol2-3D-6rK" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="gxR-vu-hDx"/>
+                <constraint firstAttribute="bottom" secondItem="Ol2-3D-6rK" secondAttribute="bottom" id="mn4-Y8-xeh"/>
+                <constraint firstItem="Ol2-3D-6rK" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="uAg-Yb-FT4"/>
+            </constraints>
+            <size key="customSize" width="155" height="133"/>
+            <point key="canvasLocation" x="107.63358778625954" y="27.816901408450704"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="ic_shop_linkedin" width="256" height="256"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

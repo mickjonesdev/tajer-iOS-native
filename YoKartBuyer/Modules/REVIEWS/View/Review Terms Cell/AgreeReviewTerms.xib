@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="AgreeReviewTerms" id="KGk-i7-Jjw" customClass="AgreeReviewTerms" customModule="Yokart" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="387" height="136"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="387" height="136"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3t8-6M-jYq">
+                        <rect key="frame" x="10" y="16" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="40" id="Bcx-mt-FhS"/>
+                            <constraint firstAttribute="height" constant="40" id="uCJ-uZ-Y0g"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="7" minY="7" maxX="7" maxY="7"/>
+                        <state key="normal" image="uncheck_box"/>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wxV-3m-nbf">
+                        <rect key="frame" x="60" y="16" width="312" height="108"/>
+                        <string key="text">I Agree That My Review, Including My Name, Username, May Be Shared By Tajer - تاجر On Its Website And Mobile App To The Public. Further Details Of Which Are Set Out In The Privacy Policy Which I Have Previously Consented</string>
+                        <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="14"/>
+                        <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="3t8-6M-jYq" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="16" id="0qZ-Eo-YF2"/>
+                    <constraint firstItem="wxV-3m-nbf" firstAttribute="leading" secondItem="3t8-6M-jYq" secondAttribute="trailing" constant="10" id="Iwk-mp-vtc"/>
+                    <constraint firstItem="3t8-6M-jYq" firstAttribute="top" secondItem="wxV-3m-nbf" secondAttribute="top" id="VW6-FE-Tab"/>
+                    <constraint firstAttribute="bottom" secondItem="wxV-3m-nbf" secondAttribute="bottom" constant="12" id="ZUv-jf-cBK"/>
+                    <constraint firstItem="3t8-6M-jYq" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="b6Q-mJ-YIn"/>
+                    <constraint firstItem="wxV-3m-nbf" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="16" id="d0E-si-t6e"/>
+                    <constraint firstAttribute="trailing" secondItem="wxV-3m-nbf" secondAttribute="trailing" constant="15" id="mpp-VN-YQS"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnTermsCheckmark" destination="3t8-6M-jYq" id="vQE-1H-jX4"/>
+                <outlet property="lblTermsConditions" destination="wxV-3m-nbf" id="Y9b-Fc-gOu"/>
+            </connections>
+            <point key="canvasLocation" x="163.04347826086959" y="131.91964285714286"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="uncheck_box" width="100" height="99"/>
+    </resources>
+</document>

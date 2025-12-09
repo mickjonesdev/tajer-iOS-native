@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="ProductDescriptonCell" rowHeight="150" id="KGk-i7-Jjw" customClass="ProductDescriptonCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="345" height="150"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="345" height="150"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="Qrf-uL-0En">
+                        <rect key="frame" x="20" y="5" width="305" height="125"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dta-Bz-nYG">
+                                <rect key="frame" x="0.0" y="0.0" width="305" height="100"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xsF-DN-4kp">
+                                        <rect key="frame" x="0.0" y="0.0" width="305" height="100"/>
+                                        <string key="text">Don't like the weather? Wait a few minutes. Easily turn these adidas PT3 pants into shorts so you can change when the conditions do. Adjust the cuffs with snaps to get the length you want. They're water-resistant, windproof and breathable</string>
+                                        <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                        <color key="textColor" red="0.090196078430000007" green="0.1333333333" blue="0.30196078430000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jOD-BV-wzw">
+                                        <rect key="frame" x="0.0" y="50" width="305" height="50"/>
+                                        <color key="backgroundColor" white="1" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="jOD-BV-wzw" firstAttribute="height" secondItem="xsF-DN-4kp" secondAttribute="height" multiplier="0.5" id="HQ2-dm-OWh"/>
+                                    <constraint firstItem="jOD-BV-wzw" firstAttribute="bottom" secondItem="xsF-DN-4kp" secondAttribute="bottom" id="NIV-Cm-qaI"/>
+                                    <constraint firstItem="jOD-BV-wzw" firstAttribute="trailing" secondItem="xsF-DN-4kp" secondAttribute="trailing" id="ObC-dZ-8Vp"/>
+                                    <constraint firstAttribute="bottom" secondItem="xsF-DN-4kp" secondAttribute="bottom" id="PKh-bK-fFw"/>
+                                    <constraint firstAttribute="trailing" secondItem="xsF-DN-4kp" secondAttribute="trailing" id="Qa2-fU-wrS"/>
+                                    <constraint firstItem="xsF-DN-4kp" firstAttribute="top" secondItem="dta-Bz-nYG" secondAttribute="top" id="djo-Wp-Dew"/>
+                                    <constraint firstItem="xsF-DN-4kp" firstAttribute="leading" secondItem="dta-Bz-nYG" secondAttribute="leading" id="eIe-EI-be6"/>
+                                    <constraint firstItem="jOD-BV-wzw" firstAttribute="leading" secondItem="xsF-DN-4kp" secondAttribute="leading" id="g5a-rO-p9H"/>
+                                </constraints>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" horizontalCompressionResistancePriority="749" contentHorizontalAlignment="left" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6lu-ew-elV">
+                                <rect key="frame" x="0.0" y="100" width="297" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="9zn-Im-J5h"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="15"/>
+                                <state key="normal" title="View More Info">
+                                    <color key="titleColor" red="0.090196078430000007" green="0.1333333333" blue="0.30196078430000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="viewMoreInfoBtnPress:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="W3j-n2-ktm"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="6lu-ew-elV" secondAttribute="trailing" constant="8" id="Akk-Rs-r1E"/>
+                        </constraints>
+                    </stackView>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="Qrf-uL-0En" secondAttribute="bottom" constant="20" id="5Gx-hU-au5"/>
+                    <constraint firstItem="Qrf-uL-0En" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="D03-Ci-PNw"/>
+                    <constraint firstItem="Qrf-uL-0En" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="N9R-fo-aJN"/>
+                    <constraint firstAttribute="trailing" secondItem="Qrf-uL-0En" secondAttribute="trailing" constant="20" id="q6U-PF-Pei"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="productDesLbl" destination="xsF-DN-4kp" id="tgh-gy-YN4"/>
+                <outlet property="viewMoreInfoBtn" destination="6lu-ew-elV" id="pZS-tP-nxV"/>
+                <outlet property="vwGridLayer" destination="jOD-BV-wzw" id="mLa-DV-AHA"/>
+            </connections>
+            <point key="canvasLocation" x="148.55072463768118" y="36.160714285714285"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

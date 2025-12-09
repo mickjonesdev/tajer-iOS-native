@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="Np8-g2-z2s" customClass="FeatureCategoryCollectionViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="146" height="145"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="146" height="145"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jacket" translatesAutoresizingMaskIntoConstraints="NO" id="waG-aJ-TD2" customClass="MSBImageView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="18" y="15" width="110" height="110"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="110" id="3gd-dL-bEb"/>
+                            <constraint firstAttribute="width" constant="110" id="5fZ-ma-AjV"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="16"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="E8L-qN-W0g" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="26" y="108" width="94" height="34"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="more" translatesAutoresizingMaskIntoConstraints="NO" id="yYK-Hg-fkD">
+                                <rect key="frame" x="72" y="11" width="12" height="12"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="12" id="0r9-yQ-HXP"/>
+                                    <constraint firstAttribute="width" constant="12" id="gGR-V7-oTy"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="c" textAlignment="center" lineBreakMode="wordWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MED-Fc-CWK" customClass="MSBLabel" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="8" y="4" width="64" height="26"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="16"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="maskToBound" value="YES"/>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                        <color key="value" systemColor="systemGray3Color"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="point" keyPath="shadowOffset">
+                                        <point key="value" x="0.0" y="3"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="shadowBlur">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="shadowSpread">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="point" keyPath="shadowOfset">
+                                        <point key="value" x="0.0" y="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="paddingTop">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="MED-Fc-CWK" firstAttribute="top" secondItem="E8L-qN-W0g" secondAttribute="top" constant="4" id="4BF-Dk-fci"/>
+                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="34" id="4ZM-jz-TYb"/>
+                            <constraint firstItem="yYK-Hg-fkD" firstAttribute="centerY" secondItem="E8L-qN-W0g" secondAttribute="centerY" id="Nvh-dc-pLM"/>
+                            <constraint firstAttribute="trailing" secondItem="yYK-Hg-fkD" secondAttribute="trailing" constant="10" id="eiP-Yy-JcI"/>
+                            <constraint firstItem="MED-Fc-CWK" firstAttribute="leading" secondItem="E8L-qN-W0g" secondAttribute="leading" constant="8" id="ib8-gZ-lVt"/>
+                            <constraint firstAttribute="bottom" secondItem="MED-Fc-CWK" secondAttribute="bottom" constant="4" id="l5Y-w4-wUl"/>
+                            <constraint firstItem="yYK-Hg-fkD" firstAttribute="leading" secondItem="MED-Fc-CWK" secondAttribute="trailing" id="ycC-Ze-Nrm"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="6"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="point" keyPath="shadowOffset">
+                                <point key="value" x="0.0" y="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowBlur">
+                                <real key="value" value="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" systemColor="systemGrayColor"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="maskToBound" value="YES"/>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowSpread">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="RXd-2x-1ct"/>
+            <constraints>
+                <constraint firstItem="E8L-qN-W0g" firstAttribute="centerY" secondItem="waG-aJ-TD2" secondAttribute="bottom" id="FVN-ps-zWl"/>
+                <constraint firstItem="E8L-qN-W0g" firstAttribute="leading" secondItem="waG-aJ-TD2" secondAttribute="leading" constant="8" id="KCX-Pt-y98"/>
+                <constraint firstItem="waG-aJ-TD2" firstAttribute="centerX" secondItem="RXd-2x-1ct" secondAttribute="centerX" id="YCm-Om-oIK"/>
+                <constraint firstItem="waG-aJ-TD2" firstAttribute="top" secondItem="Np8-g2-z2s" secondAttribute="top" constant="15" id="dKU-9v-M6J"/>
+                <constraint firstItem="E8L-qN-W0g" firstAttribute="trailing" secondItem="waG-aJ-TD2" secondAttribute="trailing" constant="-8" id="rfb-7H-ObL"/>
+            </constraints>
+            <size key="customSize" width="146" height="145"/>
+            <connections>
+                <outlet property="categoryImage" destination="waG-aJ-TD2" id="0Ph-xC-Ld0"/>
+                <outlet property="categoryName" destination="MED-Fc-CWK" id="Oj1-D4-3kL"/>
+                <outlet property="containerView" destination="E8L-qN-W0g" id="SYN-TN-bv1"/>
+            </connections>
+            <point key="canvasLocation" x="56.521739130434788" y="185.15625"/>
+        </collectionViewCell>
+    </objects>
+    <designables>
+        <designable name="MED-Fc-CWK">
+            <size key="intrinsicContentSize" width="8" height="25"/>
+        </designable>
+        <designable name="waG-aJ-TD2">
+            <size key="intrinsicContentSize" width="540" height="720"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="jacket" width="540" height="720"/>
+        <image name="more" width="14" height="14"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray3Color">
+            <color red="0.7803921568627451" green="0.7803921568627451" blue="0.80000000000000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGrayColor">
+            <color red="0.55686274509803924" green="0.55686274509803924" blue="0.57647058823529407" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

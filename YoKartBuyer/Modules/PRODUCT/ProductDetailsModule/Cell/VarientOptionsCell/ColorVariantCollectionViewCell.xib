@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="ColorVariantCollectionViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="64" height="80"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="64" height="80"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="M0m-2H-1TC" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="64" height="80"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RMe-zb-rBM" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="4" y="5" width="56" height="56"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tlb-6a-eoC" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                        <rect key="frame" x="10" y="10" width="36" height="36"/>
+                                        <color key="backgroundColor" red="0.25098039220000001" green="0.70196078429999997" blue="0.21176470589999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="36" id="Ctw-P0-6m8"/>
+                                            <constraint firstAttribute="height" constant="36" id="PyR-5G-ZT7"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="18"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                                <constraints>
+                                    <constraint firstItem="tlb-6a-eoC" firstAttribute="centerY" secondItem="RMe-zb-rBM" secondAttribute="centerY" id="1jQ-uY-kS7"/>
+                                    <constraint firstAttribute="width" constant="56" id="EE6-vd-saB"/>
+                                    <constraint firstAttribute="height" constant="56" id="QTU-Wo-nOy"/>
+                                    <constraint firstItem="tlb-6a-eoC" firstAttribute="centerX" secondItem="RMe-zb-rBM" secondAttribute="centerX" id="anl-Sr-fyg"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                        <real key="value" value="0.80000000000000004"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Green" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4qo-2h-2gj">
+                                <rect key="frame" x="2" y="63" width="60" height="16.5"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="12"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" red="0.92156862750000001" green="0.94901960780000005" blue="0.96078431369999995" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="RMe-zb-rBM" firstAttribute="centerX" secondItem="M0m-2H-1TC" secondAttribute="centerX" id="1c4-2p-zN6"/>
+                            <constraint firstItem="4qo-2h-2gj" firstAttribute="leading" secondItem="M0m-2H-1TC" secondAttribute="leading" constant="2" id="4fX-K2-d0v"/>
+                            <constraint firstItem="RMe-zb-rBM" firstAttribute="top" secondItem="M0m-2H-1TC" secondAttribute="top" constant="5" id="gLs-A3-L8Z"/>
+                            <constraint firstAttribute="trailing" secondItem="4qo-2h-2gj" secondAttribute="trailing" constant="2" id="pfI-0J-6TE"/>
+                            <constraint firstItem="4qo-2h-2gj" firstAttribute="top" secondItem="RMe-zb-rBM" secondAttribute="bottom" constant="2" id="rje-t1-j6G"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="M0m-2H-1TC" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="F9b-Sr-uXS"/>
+                <constraint firstItem="M0m-2H-1TC" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="ImN-t8-sWu"/>
+                <constraint firstAttribute="trailing" secondItem="M0m-2H-1TC" secondAttribute="trailing" id="MDh-2g-dcW"/>
+                <constraint firstAttribute="bottom" secondItem="M0m-2H-1TC" secondAttribute="bottom" id="gE2-4g-2sj"/>
+            </constraints>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <size key="customSize" width="64" height="80"/>
+            <connections>
+                <outlet property="colorView" destination="tlb-6a-eoC" id="LIK-rm-KMb"/>
+                <outlet property="containerView" destination="RMe-zb-rBM" id="aab-YN-kFS"/>
+                <outlet property="optionLbl" destination="4qo-2h-2gj" id="n3Q-c8-mG3"/>
+            </connections>
+            <point key="canvasLocation" x="140.57971014492756" y="163.39285714285714"/>
+        </collectionViewCell>
+    </objects>
+</document>

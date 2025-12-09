@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="FeatureCategoryCVC" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="220" height="250"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="220" height="250"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ope-ml-Xf1" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="0.0" y="0.0" width="220" height="250"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="featureProduct" translatesAutoresizingMaskIntoConstraints="NO" id="ebH-Yv-kJD" customClass="MSBImageView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="220" height="220"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="ebH-Yv-kJD" secondAttribute="height" multiplier="1:1" id="mT5-Pn-jES"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                        <real key="value" value="0.5"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                        <color key="value" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Headphones &amp; Speakers" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="v29-8L-XJX">
+                                <rect key="frame" x="5" y="220" width="210" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="v29-8L-XJX" firstAttribute="top" secondItem="ebH-Yv-kJD" secondAttribute="bottom" id="JfV-jP-4Ki"/>
+                            <constraint firstItem="ebH-Yv-kJD" firstAttribute="top" secondItem="ope-ml-Xf1" secondAttribute="top" id="LmD-AO-pKh"/>
+                            <constraint firstAttribute="trailing" secondItem="v29-8L-XJX" secondAttribute="trailing" constant="5" id="ZtR-z7-aVB"/>
+                            <constraint firstAttribute="bottom" secondItem="v29-8L-XJX" secondAttribute="bottom" id="eFV-r0-N1x"/>
+                            <constraint firstAttribute="trailing" secondItem="ebH-Yv-kJD" secondAttribute="trailing" id="gt6-Ag-cMv"/>
+                            <constraint firstItem="ebH-Yv-kJD" firstAttribute="leading" secondItem="ope-ml-Xf1" secondAttribute="leading" id="hOP-FT-kFg"/>
+                            <constraint firstItem="v29-8L-XJX" firstAttribute="centerX" secondItem="ope-ml-Xf1" secondAttribute="centerX" id="je0-Sm-CdL"/>
+                            <constraint firstItem="v29-8L-XJX" firstAttribute="leading" secondItem="ope-ml-Xf1" secondAttribute="leading" constant="5" id="xoV-10-exX"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="ope-ml-Xf1" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="OUq-B7-uYK"/>
+                <constraint firstAttribute="trailing" secondItem="ope-ml-Xf1" secondAttribute="trailing" id="PCM-eq-RTt"/>
+                <constraint firstAttribute="bottom" secondItem="ope-ml-Xf1" secondAttribute="bottom" id="amR-8O-FFl"/>
+                <constraint firstItem="ope-ml-Xf1" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="idi-pA-6OZ"/>
+            </constraints>
+            <size key="customSize" width="220" height="250"/>
+            <connections>
+                <outlet property="featureProductImg" destination="ebH-Yv-kJD" id="aEb-PP-ioY"/>
+                <outlet property="featureProductNameLbl" destination="v29-8L-XJX" id="rc9-fI-Ce8"/>
+            </connections>
+            <point key="canvasLocation" x="143.47826086956522" y="13.392857142857142"/>
+        </collectionViewCell>
+    </objects>
+    <designables>
+        <designable name="ebH-Yv-kJD">
+            <size key="intrinsicContentSize" width="176" height="176"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="featureProduct" width="176" height="176"/>
+    </resources>
+</document>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="ReviewHeaderView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="342" height="74"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="342" height="74"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="bottom" translatesAutoresizingMaskIntoConstraints="NO" id="wfk-mR-7Nc">
+                        <rect key="frame" x="170" y="10" width="160" height="54"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="V0n-Tf-fte" customClass="CosmosView" customModule="Cosmos">
+                                <rect key="frame" x="0.0" y="0.0" width="160" height="30"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="Hpx-ad-7oo"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="starSize">
+                                        <real key="value" value="28"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="updateOnTouch" value="NO"/>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="T2h-pF-e1u">
+                                <rect key="frame" x="0.0" y="30" width="160" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="w2u-Av-VYf"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstItem="T2h-pF-e1u" firstAttribute="top" secondItem="V0n-Tf-fte" secondAttribute="bottom" id="Hsj-UU-dmB"/>
+                            <constraint firstAttribute="trailing" secondItem="V0n-Tf-fte" secondAttribute="trailing" id="JnU-pu-oeo"/>
+                            <constraint firstItem="T2h-pF-e1u" firstAttribute="top" secondItem="V0n-Tf-fte" secondAttribute="bottom" id="KmC-TT-NNv"/>
+                            <constraint firstAttribute="trailing" secondItem="T2h-pF-e1u" secondAttribute="trailing" id="OL3-DT-oII"/>
+                            <constraint firstAttribute="bottom" secondItem="T2h-pF-e1u" secondAttribute="bottom" id="SET-jQ-eVo"/>
+                            <constraint firstItem="T2h-pF-e1u" firstAttribute="leading" secondItem="wfk-mR-7Nc" secondAttribute="leading" id="b5q-Ej-1bg"/>
+                            <constraint firstItem="V0n-Tf-fte" firstAttribute="top" secondItem="wfk-mR-7Nc" secondAttribute="top" id="fKe-8n-mcz"/>
+                            <constraint firstItem="V0n-Tf-fte" firstAttribute="leading" secondItem="wfk-mR-7Nc" secondAttribute="leading" id="oST-sf-YgC"/>
+                        </constraints>
+                    </stackView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3dV-zI-CIV">
+                        <rect key="frame" x="12" y="17" width="148" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="40" id="Cxf-yy-e3d"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="wfk-mR-7Nc" secondAttribute="trailing" constant="12" id="3XQ-5m-WK6"/>
+                    <constraint firstItem="3dV-zI-CIV" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="12" id="JxY-1C-oJw"/>
+                    <constraint firstItem="wfk-mR-7Nc" firstAttribute="leading" secondItem="3dV-zI-CIV" secondAttribute="trailing" constant="10" id="Ueg-yG-B6K"/>
+                    <constraint firstItem="3dV-zI-CIV" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="bLj-VF-ahM"/>
+                    <constraint firstItem="wfk-mR-7Nc" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="neK-ov-01n"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="headerContaierView" destination="H2p-sc-9uM" id="Ozm-S6-kkk"/>
+                <outlet property="lblOverAllRating" destination="3dV-zI-CIV" id="V7x-Bc-2jm"/>
+                <outlet property="lblTotalRatings" destination="T2h-pF-e1u" id="sDe-uZ-c9j"/>
+                <outlet property="ratingView" destination="V0n-Tf-fte" id="9Qv-mu-QaL"/>
+            </connections>
+            <point key="canvasLocation" x="150.72463768115944" y="94.419642857142847"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

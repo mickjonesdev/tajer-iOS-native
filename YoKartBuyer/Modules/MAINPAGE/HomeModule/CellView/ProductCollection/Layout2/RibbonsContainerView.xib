@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21507"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="RibbonsContainerView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <connections>
+                <outlet property="newItemLeadingAnchore" destination="49Y-tE-BdE" id="GQk-Hi-68y"/>
+                <outlet property="newItemRibbonView" destination="L28-Zd-hCd" id="Baq-Xe-igi"/>
+                <outlet property="newItemTrailingAnchore" destination="iPe-Ec-Iy9" id="ycF-Z0-MvC"/>
+                <outlet property="ratedItemsRibbonLeadingAnchor" destination="c9b-WZ-EfG" id="0c3-A1-We1"/>
+                <outlet property="ratedItemsRibbonTrailingAnchor" destination="Tnw-qU-LWD" id="UIq-Uu-end"/>
+                <outlet property="ratedItemsRibbonView" destination="1Wg-Pf-lxa" id="krW-9c-zn6"/>
+                <outlet property="ratedItemsRibbonViewWidthAnchor" destination="cRB-Pw-dNY" id="rTG-Kd-jTr"/>
+                <outlet property="rectangleRibbonLeadingAnchor" destination="uNq-Ga-jYb" id="dEi-pI-rqw"/>
+                <outlet property="rectangleRibbonTrailingAnchor" destination="NXa-di-1bK" id="gBA-bV-Eqo"/>
+                <outlet property="rectangleRibbonView" destination="jr3-eH-e16" id="9Bq-0r-Czm"/>
+                <outlet property="starRibbonHeightAnchor" destination="6GT-C4-YuZ" id="Iq3-0E-4KG"/>
+                <outlet property="starRibbonLeadingAnchor" destination="DoQ-p8-iQ1" id="8gb-eQ-2mT"/>
+                <outlet property="starRibbonTrailingAnchor" destination="5CR-Ku-bP5" id="xy7-Ht-Npp"/>
+                <outlet property="starRibbonView" destination="chK-57-kDs" id="fUb-X0-pyl"/>
+                <outlet property="starRibbonWidthAnchor" destination="Pj9-s6-8aQ" id="3fx-SJ-Z2F"/>
+                <outlet property="vwContent" destination="iN0-l3-epB" id="0Ar-GZ-gfJ"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="89"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="L28-Zd-hCd" customClass="TriangleLabelView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                    <rect key="frame" x="3" y="3" width="70" height="70"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="70" id="4Yo-YW-OkR"/>
+                        <constraint firstAttribute="width" constant="70" id="t3l-PC-WDL"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1Wg-Pf-lxa" customClass="RatedRibbonView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                    <rect key="frame" x="105" y="13" width="110" height="20"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="110" id="cRB-Pw-dNY"/>
+                        <constraint firstAttribute="height" constant="20" id="kf5-qj-TAn"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jr3-eH-e16" customClass="RectangleRibbonView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                    <rect key="frame" x="120" y="0.0" width="90" height="40"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="IH3-au-qdB"/>
+                        <constraint firstAttribute="width" constant="90" id="udV-zp-RJu"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="chK-57-kDs" customClass="StarRibbonView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                    <rect key="frame" x="139" y="3" width="56" height="56"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="56" id="6GT-C4-YuZ"/>
+                        <constraint firstAttribute="width" constant="56" id="Pj9-s6-8aQ"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="L28-Zd-hCd" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="3" id="49Y-tE-BdE"/>
+                <constraint firstAttribute="trailing" secondItem="chK-57-kDs" secondAttribute="trailing" priority="900" constant="125" id="5CR-Ku-bP5"/>
+                <constraint firstItem="jr3-eH-e16" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="AmB-63-qOY"/>
+                <constraint firstItem="chK-57-kDs" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="iN0-l3-epB" secondAttribute="leading" priority="900" constant="125" id="DoQ-p8-iQ1"/>
+                <constraint firstAttribute="trailing" secondItem="jr3-eH-e16" secondAttribute="trailing" priority="900" constant="110" id="NXa-di-1bK"/>
+                <constraint firstAttribute="trailing" secondItem="1Wg-Pf-lxa" secondAttribute="trailing" priority="900" constant="105" id="Tnw-qU-LWD"/>
+                <constraint firstItem="1Wg-Pf-lxa" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="iN0-l3-epB" secondAttribute="leading" priority="900" constant="105" id="c9b-WZ-EfG"/>
+                <constraint firstAttribute="trailing" secondItem="L28-Zd-hCd" secondAttribute="trailing" priority="900" constant="3" id="iPe-Ec-Iy9"/>
+                <constraint firstItem="L28-Zd-hCd" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="3" id="luf-7C-dbg"/>
+                <constraint firstItem="chK-57-kDs" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="3" id="ojJ-Zg-kBe"/>
+                <constraint firstItem="1Wg-Pf-lxa" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="13" id="tgx-Dm-b0F"/>
+                <constraint firstItem="jr3-eH-e16" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="iN0-l3-epB" secondAttribute="leading" priority="999" constant="110" id="uNq-Ga-jYb"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="152.17391304347828" y="-151.00446428571428"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

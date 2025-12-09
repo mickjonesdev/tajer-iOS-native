@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="99" id="KGk-i7-Jjw" customClass="MainWishListTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="396" height="99"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="396" height="99"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4Az-ml-nea" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="10" y="12" width="376" height="43"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Default WishList" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="35D-5d-szE">
+                                <rect key="frame" x="15" y="11.5" width="106.5" height="20"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="14"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jmz-W9-YEz">
+                                <rect key="frame" x="278" y="-0.5" width="88" height="44"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="q7g-N2-BXX">
+                                        <rect key="frame" x="0.0" y="0.0" width="44" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="20M-Mt-SGp"/>
+                                            <constraint firstAttribute="width" constant="44" id="HBx-ED-LRH"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.25098039220000001" green="0.70196078429999997" blue="0.21176470589999999" alpha="1" colorSpace="calibratedRGB"/>
+                                        <inset key="imageEdgeInsets" minX="13" minY="13" maxX="13" maxY="13"/>
+                                        <state key="normal" image="radio_unclick"/>
+                                        <connections>
+                                            <action selector="radioBtnPress:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="7M7-1b-6az"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rnN-Am-ieB">
+                                        <rect key="frame" x="44" y="0.0" width="44" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="44" id="WtM-7z-ho1"/>
+                                            <constraint firstAttribute="height" constant="44" id="dCU-18-RTk"/>
+                                        </constraints>
+                                        <color key="tintColor" red="1" green="0.14901960780000001" blue="0.14901960780000001" alpha="1" colorSpace="calibratedRGB"/>
+                                        <inset key="imageEdgeInsets" minX="12" minY="12" maxX="12" maxY="12"/>
+                                        <state key="normal" image="address_delted"/>
+                                        <connections>
+                                            <action selector="deleteBtnPress:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="ajb-O4-07Z"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="y8e-qs-jee"/>
+                                </constraints>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="(5)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="f9A-8o-iHS">
+                                <rect key="frame" x="127.5" y="12" width="18" height="19"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="19" id="0Jj-7Y-GOw"/>
+                                    <constraint firstAttribute="width" constant="18" id="Yaa-OL-meG"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="14"/>
+                                <color key="textColor" red="0.50196078430000002" green="0.50196078430000002" blue="0.50196078430000002" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="f9A-8o-iHS" firstAttribute="centerY" secondItem="jmz-W9-YEz" secondAttribute="centerY" id="3Wj-jZ-Es3"/>
+                            <constraint firstAttribute="trailing" secondItem="jmz-W9-YEz" secondAttribute="trailing" constant="10" id="M8a-Ga-znD"/>
+                            <constraint firstItem="f9A-8o-iHS" firstAttribute="leading" secondItem="35D-5d-szE" secondAttribute="trailing" constant="6" id="c5D-SL-ZFX"/>
+                            <constraint firstItem="jmz-W9-YEz" firstAttribute="centerY" secondItem="4Az-ml-nea" secondAttribute="centerY" id="cAv-lj-aXf"/>
+                            <constraint firstItem="f9A-8o-iHS" firstAttribute="leading" secondItem="35D-5d-szE" secondAttribute="trailing" constant="6" id="iH7-qe-ruQ"/>
+                            <constraint firstItem="35D-5d-szE" firstAttribute="leading" secondItem="4Az-ml-nea" secondAttribute="leading" constant="15" id="l9b-iH-l5n"/>
+                            <constraint firstItem="f9A-8o-iHS" firstAttribute="centerY" secondItem="35D-5d-szE" secondAttribute="centerY" id="q9H-wB-nvr"/>
+                            <constraint firstItem="35D-5d-szE" firstAttribute="top" secondItem="4Az-ml-nea" secondAttribute="top" constant="11.5" id="r7u-Ft-bu7"/>
+                            <constraint firstItem="jmz-W9-YEz" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="f9A-8o-iHS" secondAttribute="trailing" constant="15" id="vUJ-Ay-seW"/>
+                            <constraint firstItem="f9A-8o-iHS" firstAttribute="top" secondItem="4Az-ml-nea" secondAttribute="top" constant="12" id="wtH-AQ-Ylv"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="6"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="4Az-ml-nea" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="7VM-1t-Zdw"/>
+                    <constraint firstAttribute="trailing" secondItem="4Az-ml-nea" secondAttribute="trailing" constant="10" id="IHq-xe-R0t"/>
+                    <constraint firstAttribute="bottom" secondItem="4Az-ml-nea" secondAttribute="bottom" constant="10" id="fHW-Ql-cN8"/>
+                    <constraint firstItem="4Az-ml-nea" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="12" id="jgE-Yx-5xq"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="deleteBtn" destination="rnN-Am-ieB" id="Gg4-eS-54y"/>
+                <outlet property="layoutBottomView" destination="fHW-Ql-cN8" id="grh-bi-3Fa"/>
+                <outlet property="radioBtnPress" destination="q7g-N2-BXX" id="UfV-0k-xCQ"/>
+                <outlet property="wishListNameLbl" destination="35D-5d-szE" id="zUP-u2-485"/>
+                <outlet property="wishListProductCountLbl" destination="f9A-8o-iHS" id="Gfp-WX-1Mn"/>
+            </connections>
+            <point key="canvasLocation" x="186.95652173913044" y="171.76339285714286"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="address_delted" width="22" height="22"/>
+        <image name="radio_unclick" width="50" height="50"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

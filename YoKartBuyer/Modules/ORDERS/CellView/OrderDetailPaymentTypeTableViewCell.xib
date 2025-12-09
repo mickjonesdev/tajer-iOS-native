@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+        <array key="NunitoSans-SemiBold.ttf">
+            <string>NunitoSans-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="151" id="KGk-i7-Jjw" customClass="OrderDetailPaymentTypeTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="486" height="151"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="486" height="151"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oRQ-mV-ypP" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="15" y="10" width="456" height="140"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Payment Method" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8tf-TG-OUk">
+                                <rect key="frame" x="15" y="10" width="386" height="19.5"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cash On Delivery" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ij4-zY-HQj">
+                                <rect key="frame" x="15" y="35.5" width="386" height="20.5"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="15"/>
+                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="a5j-R3-wWS">
+                                <rect key="frame" x="0.0" y="61" width="456" height="1"/>
+                                <color key="backgroundColor" red="0.86666666670000003" green="0.90196078430000004" blue="0.92156862750000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="m68-5Z-zhq"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s0l-a0-yQm">
+                                <rect key="frame" x="384" y="10" width="62" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="aDd-yR-XZb"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="NunitoSans-SemiBold" family="Nunito Sans" pointSize="15"/>
+                                <state key="normal" title="Pay Now">
+                                    <color key="titleColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="payNowBtnPress:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="9Jj-dP-Ba9"/>
+                                </connections>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="UQK-kr-gzJ">
+                                <rect key="frame" x="15" y="67" width="426" height="68.5"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Shipping Mode" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hrd-Wd-xRM">
+                                        <rect key="frame" x="0.0" y="0.0" width="426" height="19.5"/>
+                                        <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Standard Shipping" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="z22-rv-91o">
+                                        <rect key="frame" x="0.0" y="24.5" width="426" height="19.5"/>
+                                        <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                        <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="0.46391369049999998" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Standard Shipping" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="geB-KP-YyY">
+                                        <rect key="frame" x="0.0" y="49" width="426" height="19.5"/>
+                                        <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="14"/>
+                                        <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="0.46391369049999998" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="UQK-kr-gzJ" secondAttribute="bottom" constant="4.5" id="0ya-lH-PP5"/>
+                            <constraint firstAttribute="trailing" secondItem="Ij4-zY-HQj" secondAttribute="trailing" constant="55" id="5Bd-Nz-5f8"/>
+                            <constraint firstItem="Ij4-zY-HQj" firstAttribute="top" secondItem="8tf-TG-OUk" secondAttribute="bottom" constant="6" id="6M5-af-Nps"/>
+                            <constraint firstItem="8tf-TG-OUk" firstAttribute="leading" secondItem="oRQ-mV-ypP" secondAttribute="leading" constant="15" id="8f1-LG-wV5"/>
+                            <constraint firstItem="s0l-a0-yQm" firstAttribute="top" secondItem="8tf-TG-OUk" secondAttribute="top" id="8f4-88-R5X"/>
+                            <constraint firstItem="8tf-TG-OUk" firstAttribute="top" secondItem="oRQ-mV-ypP" secondAttribute="top" constant="10" id="JhD-Na-T16"/>
+                            <constraint firstAttribute="trailing" secondItem="8tf-TG-OUk" secondAttribute="trailing" constant="55" id="MTT-qa-25F"/>
+                            <constraint firstItem="UQK-kr-gzJ" firstAttribute="top" secondItem="a5j-R3-wWS" secondAttribute="bottom" constant="5" id="OCb-Sj-cA6"/>
+                            <constraint firstAttribute="trailing" secondItem="a5j-R3-wWS" secondAttribute="trailing" id="Rii-bd-bfI"/>
+                            <constraint firstAttribute="trailing" secondItem="s0l-a0-yQm" secondAttribute="trailing" constant="10" id="dnf-ja-qoD"/>
+                            <constraint firstItem="a5j-R3-wWS" firstAttribute="leading" secondItem="oRQ-mV-ypP" secondAttribute="leading" id="ed6-FK-h14"/>
+                            <constraint firstItem="Ij4-zY-HQj" firstAttribute="leading" secondItem="oRQ-mV-ypP" secondAttribute="leading" constant="15" id="fmI-9j-aC9"/>
+                            <constraint firstItem="a5j-R3-wWS" firstAttribute="top" secondItem="Ij4-zY-HQj" secondAttribute="bottom" constant="5" id="gZu-L8-JmA"/>
+                            <constraint firstAttribute="trailing" secondItem="UQK-kr-gzJ" secondAttribute="trailing" constant="15" id="s5e-XU-xc8"/>
+                            <constraint firstItem="UQK-kr-gzJ" firstAttribute="leading" secondItem="oRQ-mV-ypP" secondAttribute="leading" constant="15" id="xmU-bO-9PJ"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints>
+                    <constraint firstItem="oRQ-mV-ypP" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="5xz-Ag-k2i"/>
+                    <constraint firstAttribute="bottom" secondItem="oRQ-mV-ypP" secondAttribute="bottom" constant="1" id="NYb-nP-QRC"/>
+                    <constraint firstAttribute="trailing" secondItem="oRQ-mV-ypP" secondAttribute="trailing" constant="15" id="V9Q-lH-oAZ"/>
+                    <constraint firstItem="oRQ-mV-ypP" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="w93-49-ibd"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="lblDate" destination="geB-KP-YyY" id="fXv-HP-DD5"/>
+                <outlet property="lblDevider" destination="a5j-R3-wWS" id="tYs-W8-wMc"/>
+                <outlet property="lblShippingKey" destination="hrd-Wd-xRM" id="GPh-32-CH2"/>
+                <outlet property="lblShippingValue" destination="z22-rv-91o" id="dRV-wr-Co5"/>
+                <outlet property="payNowBtn" destination="s0l-a0-yQm" id="VLr-IO-D9m"/>
+                <outlet property="paymentMethodKeyLbl" destination="8tf-TG-OUk" id="wRm-qx-V6D"/>
+                <outlet property="paymentMethodValueLbl" destination="Ij4-zY-HQj" id="cV9-fk-cWV"/>
+            </connections>
+            <point key="canvasLocation" x="246.37681159420291" y="164.39732142857142"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

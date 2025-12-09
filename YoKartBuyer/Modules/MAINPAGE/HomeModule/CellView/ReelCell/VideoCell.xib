@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="VideoCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="242" height="275"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="242" height="275"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YFr-fn-AW1">
+                        <rect key="frame" x="0.0" y="5" width="242" height="265"/>
+                        <color key="backgroundColor" systemColor="systemGray6Color"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <integer key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <view clipsSubviews="YES" alpha="0.80000000000000004" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qYg-Sg-Ivf">
+                        <rect key="frame" x="0.0" y="225" width="242" height="45"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="45" id="pyM-xX-NLH"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <integer key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Women's Top" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6NI-0F-2ba">
+                        <rect key="frame" x="5" y="230" width="232" height="35"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="6NI-0F-2ba" firstAttribute="bottom" secondItem="qYg-Sg-Ivf" secondAttribute="bottom" constant="-5" id="0C9-vU-V2p"/>
+                <constraint firstAttribute="trailing" secondItem="qYg-Sg-Ivf" secondAttribute="trailing" id="8AU-sF-QNv"/>
+                <constraint firstItem="6NI-0F-2ba" firstAttribute="trailing" secondItem="qYg-Sg-Ivf" secondAttribute="trailing" constant="-5" id="8XN-Od-YKI"/>
+                <constraint firstItem="YFr-fn-AW1" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="LU4-1z-Aa1"/>
+                <constraint firstItem="qYg-Sg-Ivf" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="RjA-Nv-oVw"/>
+                <constraint firstItem="6NI-0F-2ba" firstAttribute="leading" secondItem="qYg-Sg-Ivf" secondAttribute="leading" constant="5" id="Tls-pe-Sr2"/>
+                <constraint firstItem="6NI-0F-2ba" firstAttribute="top" secondItem="qYg-Sg-Ivf" secondAttribute="top" constant="5" id="dwU-5k-ALo"/>
+                <constraint firstAttribute="bottom" secondItem="qYg-Sg-Ivf" secondAttribute="bottom" constant="5" id="kQK-Nr-jNH"/>
+                <constraint firstAttribute="trailing" secondItem="YFr-fn-AW1" secondAttribute="trailing" id="l8c-tW-xsb"/>
+                <constraint firstAttribute="bottom" secondItem="YFr-fn-AW1" secondAttribute="bottom" constant="5" id="qe5-7C-Hk9"/>
+                <constraint firstItem="YFr-fn-AW1" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="5" id="zwX-gy-GCu"/>
+            </constraints>
+            <size key="customSize" width="242" height="275"/>
+            <connections>
+                <outlet property="gradientView" destination="qYg-Sg-Ivf" id="kO9-wc-4J0"/>
+                <outlet property="productNameLbl" destination="6NI-0F-2ba" id="3Ia-WA-ajd"/>
+                <outlet property="videoView" destination="YFr-fn-AW1" id="VCK-Qc-kC3"/>
+            </connections>
+            <point key="canvasLocation" x="270.2290076335878" y="77.816901408450704"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemGray6Color">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

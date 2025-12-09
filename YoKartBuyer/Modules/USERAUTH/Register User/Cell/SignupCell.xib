@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="SignupCell" rowHeight="113" id="KGk-i7-Jjw" customClass="SignupCell" customModule="Tajer___تاجر" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="581" height="113"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="581" height="113"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="BvH-l5-vnz">
+                        <rect key="frame" x="0.0" y="10" width="581" height="112"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Username" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sOS-Nk-3jW">
+                                <rect key="frame" x="0.0" y="0.0" width="581" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="YYG-X1-ZIe"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <color key="textColor" systemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VxO-oK-k23" customClass="MSBView" customModule="Tajer___تاجر" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="40" width="581" height="62"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="wnm-gD-MbT">
+                                        <rect key="frame" x="10" y="0.0" width="531" height="62"/>
+                                        <subviews>
+                                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ETc-8W-gY0">
+                                                <rect key="frame" x="0.0" y="0.0" width="531" height="62"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="62" id="WvT-ma-7si"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" keyboardType="emailAddress"/>
+                                            </textField>
+                                        </subviews>
+                                    </stackView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jgQ-hs-B6m" customClass="MSBButton" customModule="Tajer___تاجر" customModuleProvider="target">
+                                        <rect key="frame" x="536" y="13.5" width="35" height="35"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="35" id="Jpj-h3-TCZ"/>
+                                            <constraint firstAttribute="height" constant="35" id="biq-QS-gj2"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="new_warning"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="25"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="wnm-gD-MbT" firstAttribute="leading" secondItem="VxO-oK-k23" secondAttribute="leading" constant="10" id="Eoy-2e-OUS"/>
+                                    <constraint firstAttribute="bottom" secondItem="wnm-gD-MbT" secondAttribute="bottom" id="G5x-2j-qqT"/>
+                                    <constraint firstAttribute="trailing" secondItem="jgQ-hs-B6m" secondAttribute="trailing" constant="10" id="NoD-KI-OTA"/>
+                                    <constraint firstItem="jgQ-hs-B6m" firstAttribute="centerY" secondItem="ETc-8W-gY0" secondAttribute="centerY" id="QDA-2c-a1T"/>
+                                    <constraint firstItem="wnm-gD-MbT" firstAttribute="top" secondItem="VxO-oK-k23" secondAttribute="top" id="imb-Q5-nXE"/>
+                                    <constraint firstAttribute="height" constant="62" id="lvS-Yv-hnM"/>
+                                    <constraint firstAttribute="trailing" secondItem="wnm-gD-MbT" secondAttribute="trailing" constant="40" id="qqM-VF-8ao"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="15"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                        <real key="value" value="1"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                        <color key="value" systemColor="systemGray2Color"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0Dj-hY-fij">
+                                <rect key="frame" x="0.0" y="112" width="581" height="0.0"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <color key="textColor" systemColor="darkTextColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                    </stackView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="BvH-l5-vnz" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="G49-C9-RAG"/>
+                    <constraint firstAttribute="trailing" secondItem="BvH-l5-vnz" secondAttribute="trailing" id="Gpn-6g-RfY"/>
+                    <constraint firstItem="BvH-l5-vnz" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="Ozx-SR-3Ov"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="BvH-l5-vnz" secondAttribute="bottom" id="nzo-8W-f8f"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnTogglePassword" destination="jgQ-hs-B6m" id="oY9-JW-OOL"/>
+                <outlet property="lblSignUpTitle" destination="sOS-Nk-3jW" id="lM7-sH-yZa"/>
+                <outlet property="signUpView" destination="VxO-oK-k23" id="Lpf-nh-vYR"/>
+                <outlet property="signupAlertLbl" destination="0Dj-hY-fij" id="j7i-QN-SrR"/>
+                <outlet property="signupStack" destination="wnm-gD-MbT" id="71i-zb-GHj"/>
+                <outlet property="signupTF" destination="ETc-8W-gY0" id="0il-R3-DgZ"/>
+            </connections>
+            <point key="canvasLocation" x="326.81159420289856" y="175.11160714285714"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="new_warning" width="25.5" height="26"/>
+        <systemColor name="darkTextColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294117647061" green="0.68235294117647061" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

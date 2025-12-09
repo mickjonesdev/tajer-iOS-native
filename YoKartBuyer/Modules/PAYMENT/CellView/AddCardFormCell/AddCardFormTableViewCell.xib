@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15509"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="474" id="KGk-i7-Jjw" customClass="AddCardFormTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="451" height="474"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="451" height="474"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cj4-Da-Sqm">
+                        <rect key="frame" x="0.0" y="0.0" width="451" height="15"/>
+                        <color key="backgroundColor" red="0.92156862750000001" green="0.94901960780000005" blue="0.96078431369999995" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="15" id="EMt-7e-kdH"/>
+                        </constraints>
+                    </view>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sA3-pj-dnC" customClass="MSBView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                        <rect key="frame" x="10" y="20" width="431" height="449"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fGe-oD-Ee7" customClass="MSBButton" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="10" y="395" width="44" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="QDx-ux-yfU"/>
+                                    <constraint firstAttribute="width" constant="44" id="ave-me-kVe"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="44" id="cWN-WJ-URZ"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="44" id="vZs-08-FEA"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="7" minY="7" maxX="7" maxY="7"/>
+                                <state key="normal" image="uncheck_box">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="0.0"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="checkBoxBtn:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="M00-LP-a4P"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Save card for future payments" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zLZ-WZ-8Iv">
+                                <rect key="frame" x="64" y="406" width="215" height="22"/>
+                                <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="16"/>
+                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="zLZ-WZ-8Iv" firstAttribute="centerY" secondItem="fGe-oD-Ee7" secondAttribute="centerY" id="0r7-1c-3pG"/>
+                            <constraint firstItem="zLZ-WZ-8Iv" firstAttribute="leading" secondItem="fGe-oD-Ee7" secondAttribute="trailing" constant="10" id="18j-2n-d1a"/>
+                            <constraint firstItem="fGe-oD-Ee7" firstAttribute="leading" secondItem="sA3-pj-dnC" secondAttribute="leading" constant="10" id="F6l-E5-ac9"/>
+                            <constraint firstAttribute="bottom" secondItem="fGe-oD-Ee7" secondAttribute="bottom" constant="10" id="L7Q-9V-SRw"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.92156862750000001" green="0.94901960780000005" blue="0.96078431369999995" alpha="1" colorSpace="calibratedRGB"/>
+                <constraints>
+                    <constraint firstItem="sA3-pj-dnC" firstAttribute="top" secondItem="cj4-Da-Sqm" secondAttribute="bottom" constant="5" id="0Yi-kQ-mpW"/>
+                    <constraint firstItem="cj4-Da-Sqm" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="3mv-7L-wiZ"/>
+                    <constraint firstAttribute="trailing" secondItem="sA3-pj-dnC" secondAttribute="trailing" constant="10" id="5co-3Z-PcW"/>
+                    <constraint firstAttribute="trailing" secondItem="cj4-Da-Sqm" secondAttribute="trailing" id="9AJ-qZ-3lg"/>
+                    <constraint firstItem="cj4-Da-Sqm" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="H01-3r-ap4"/>
+                    <constraint firstItem="sA3-pj-dnC" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="10" id="To7-T8-Plc"/>
+                    <constraint firstAttribute="bottom" secondItem="sA3-pj-dnC" secondAttribute="bottom" constant="5" id="qAE-yV-Cny"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="checkBoxBtn" destination="fGe-oD-Ee7" id="Krt-I7-Fd3"/>
+                <outlet property="containerView" destination="sA3-pj-dnC" id="v6H-go-Sag"/>
+                <outlet property="creditCardView" destination="cj4-Da-Sqm" id="EMf-kg-Vet"/>
+            </connections>
+            <point key="canvasLocation" x="-205.07246376811597" y="284.59821428571428"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="uncheck_box" width="100" height="99"/>
+    </resources>
+</document>

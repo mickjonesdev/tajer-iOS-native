@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="PriceDetailHeaderView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="478" height="103"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Whj-bT-JVh">
+                    <rect key="frame" x="20" y="0.0" width="438" height="103"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dcI-f2-UHR">
+                            <rect key="frame" x="20" y="5" width="42" height="93"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="dcI-f2-UHR" secondAttribute="bottom" constant="5" id="6zB-Ij-NNv"/>
+                        <constraint firstItem="dcI-f2-UHR" firstAttribute="leading" secondItem="Whj-bT-JVh" secondAttribute="leading" constant="20" id="8ho-T1-SfY"/>
+                        <constraint firstItem="dcI-f2-UHR" firstAttribute="centerY" secondItem="Whj-bT-JVh" secondAttribute="centerY" id="Ukn-Rt-8yR"/>
+                        <constraint firstItem="dcI-f2-UHR" firstAttribute="top" secondItem="Whj-bT-JVh" secondAttribute="top" constant="5" id="c7g-gD-pqR"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Whj-bT-JVh" secondAttribute="trailing" constant="20" id="PC9-i0-wCv"/>
+                <constraint firstItem="Whj-bT-JVh" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="20" id="QHj-wh-xIH"/>
+                <constraint firstItem="Whj-bT-JVh" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="fgB-GM-Vm1"/>
+                <constraint firstAttribute="bottom" secondItem="Whj-bT-JVh" secondAttribute="bottom" id="qrl-rr-dF2"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="88.549618320610676" y="283.45070422535213"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

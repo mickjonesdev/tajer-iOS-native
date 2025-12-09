@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="ColorSetCollectionViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="110" height="73"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="110" height="73"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YBi-5k-iSL">
+                        <rect key="frame" x="24.333333333333332" y="6" width="61.333333333333329" height="61"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sAx-kP-obd">
+                        <rect key="frame" x="29.333333333333332" y="11" width="51.333333333333343" height="51"/>
+                        <color key="backgroundColor" systemColor="systemPinkColor"/>
+                        <constraints>
+                            <constraint firstAttribute="width" secondItem="sAx-kP-obd" secondAttribute="height" multiplier="1:1" id="Ll5-8g-5mq"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                        <connections>
+                            <action selector="actionSelectColor:" destination="gTV-IL-0wX" eventType="touchUpInside" id="a1w-il-mUJ"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="YBi-5k-iSL" firstAttribute="leading" secondItem="sAx-kP-obd" secondAttribute="leading" constant="-5" id="BbY-Ye-B9d"/>
+                <constraint firstItem="sAx-kP-obd" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="LDB-8e-FEh"/>
+                <constraint firstItem="sAx-kP-obd" firstAttribute="height" secondItem="gTV-IL-0wX" secondAttribute="height" multiplier="0.7" id="bq9-JU-jIh"/>
+                <constraint firstItem="sAx-kP-obd" firstAttribute="centerY" secondItem="gTV-IL-0wX" secondAttribute="centerY" id="esT-TH-omn"/>
+                <constraint firstItem="YBi-5k-iSL" firstAttribute="top" secondItem="sAx-kP-obd" secondAttribute="top" constant="-5" id="euT-e5-fmY"/>
+                <constraint firstItem="YBi-5k-iSL" firstAttribute="trailing" secondItem="sAx-kP-obd" secondAttribute="trailing" constant="5" id="gzu-k5-aD3"/>
+                <constraint firstItem="YBi-5k-iSL" firstAttribute="bottom" secondItem="sAx-kP-obd" secondAttribute="bottom" constant="5" id="yKW-OF-bEI"/>
+            </constraints>
+            <size key="customSize" width="110" height="73"/>
+            <connections>
+                <outlet property="backView" destination="YBi-5k-iSL" id="mNl-XL-vs8"/>
+                <outlet property="btnColor" destination="sAx-kP-obd" id="m8a-Dh-Oga"/>
+            </connections>
+            <point key="canvasLocation" x="4.5801526717557248" y="29.929577464788736"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

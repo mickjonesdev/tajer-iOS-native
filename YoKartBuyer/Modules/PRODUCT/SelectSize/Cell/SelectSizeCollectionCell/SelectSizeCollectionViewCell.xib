@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="SelectSizeCollectionViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="127" height="80"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="127" height="80"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jSU-wG-h1W">
+                        <rect key="frame" x="0.0" y="5" width="127" height="70"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7qG-pW-BtW">
+                                <rect key="frame" x="0.0" y="0.0" width="117" height="70"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bUP-zA-H2Y">
+                                        <rect key="frame" x="5" y="0.0" width="107" height="70"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vcQ-uB-tfe">
+                                        <rect key="frame" x="5" y="0.0" width="107" height="70"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title=" "/>
+                                        <connections>
+                                            <action selector="actionSelectSize:" destination="gTV-IL-0wX" eventType="touchUpInside" id="a7n-Fo-W3P"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstItem="vcQ-uB-tfe" firstAttribute="leading" secondItem="bUP-zA-H2Y" secondAttribute="leading" id="CZV-8b-xcF"/>
+                                    <constraint firstItem="bUP-zA-H2Y" firstAttribute="leading" secondItem="7qG-pW-BtW" secondAttribute="leading" constant="5" id="D75-Gz-X4B"/>
+                                    <constraint firstItem="bUP-zA-H2Y" firstAttribute="top" secondItem="7qG-pW-BtW" secondAttribute="top" id="EMo-ZR-DFZ"/>
+                                    <constraint firstAttribute="bottom" secondItem="bUP-zA-H2Y" secondAttribute="bottom" id="eV8-n1-7tD"/>
+                                    <constraint firstItem="vcQ-uB-tfe" firstAttribute="bottom" secondItem="bUP-zA-H2Y" secondAttribute="bottom" id="fWl-vA-IWv"/>
+                                    <constraint firstItem="vcQ-uB-tfe" firstAttribute="top" secondItem="bUP-zA-H2Y" secondAttribute="top" id="hpN-e9-ukq"/>
+                                    <constraint firstItem="vcQ-uB-tfe" firstAttribute="trailing" secondItem="bUP-zA-H2Y" secondAttribute="trailing" id="q9k-7f-hnV"/>
+                                    <constraint firstAttribute="trailing" secondItem="bUP-zA-H2Y" secondAttribute="trailing" constant="5" id="yD0-9j-8BZ"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="7qG-pW-BtW" secondAttribute="trailing" constant="10" id="AEr-zw-JO7"/>
+                            <constraint firstAttribute="bottom" secondItem="7qG-pW-BtW" secondAttribute="bottom" id="Phq-9u-ocO"/>
+                            <constraint firstItem="7qG-pW-BtW" firstAttribute="leading" secondItem="jSU-wG-h1W" secondAttribute="leading" id="gmK-y5-rwY"/>
+                            <constraint firstItem="7qG-pW-BtW" firstAttribute="top" secondItem="jSU-wG-h1W" secondAttribute="top" id="z3h-ec-3dX"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="jSU-wG-h1W" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="5" id="Fel-ZW-afB"/>
+                <constraint firstAttribute="trailing" secondItem="jSU-wG-h1W" secondAttribute="trailing" id="Otc-a9-ycY"/>
+                <constraint firstItem="jSU-wG-h1W" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="PJH-uj-4P0"/>
+                <constraint firstAttribute="bottom" secondItem="jSU-wG-h1W" secondAttribute="bottom" constant="5" id="etS-l5-OOZ"/>
+            </constraints>
+            <size key="customSize" width="127" height="80"/>
+            <connections>
+                <outlet property="btnSize" destination="vcQ-uB-tfe" id="wSd-ed-amA"/>
+                <outlet property="lblSize" destination="bUP-zA-H2Y" id="Th5-xH-OtE"/>
+                <outlet property="viewback" destination="7qG-pW-BtW" id="lly-D7-ArY"/>
+            </connections>
+            <point key="canvasLocation" x="-570.2290076335878" y="-14.788732394366198"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

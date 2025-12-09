@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="NunitoSans-Bold.ttf">
+            <string>NunitoSans-Bold</string>
+        </array>
+        <array key="NunitoSans-Regular.ttf">
+            <string>NunitoSans-Regular</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <!--Pickup Sechdular View Controller-->
+        <scene sceneID="8O9-WU-Lvx">
+            <objects>
+                <viewController storyboardIdentifier="PickupSechdularViewController" id="RLi-H4-ceX" customClass="PickupSechdularViewController" customModule="Yokart_V9_Buyer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ns6-K1-mf1">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iOR-Ba-7Gs" customClass="FSCalendar">
+                                <rect key="frame" x="0.0" y="-4" width="414" height="350"/>
+                                <color key="backgroundColor" red="0.090196078430000007" green="0.1333333333" blue="0.30196078430000001" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="350" id="gwc-CF-tuZ"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="selectionColor">
+                                        <color key="value" red="0.25098039220000001" green="0.70196078429999997" blue="0.21176470589999999" alpha="1" colorSpace="calibratedRGB"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="todaySelectionColor">
+                                        <color key="value" red="0.25098039220000001" green="0.70196078429999997" blue="0.21176470589999999" alpha="1" colorSpace="calibratedRGB"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="todayColor">
+                                        <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="headerTitleColor">
+                                        <color key="value" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="weekdayTextColor">
+                                        <color key="value" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="titleDefaultColor">
+                                        <color key="value" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AUg-NL-02X">
+                                <rect key="frame" x="0.0" y="396" width="414" height="500"/>
+                                <subviews>
+                                    <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="bar_icon" translatesAutoresizingMaskIntoConstraints="NO" id="Wbv-5k-BKO">
+                                        <rect key="frame" x="147" y="7" width="120" height="7"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="120" id="6ak-be-he6"/>
+                                            <constraint firstAttribute="height" constant="7" id="kGs-6W-TRg"/>
+                                        </constraints>
+                                    </imageView>
+                                    <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="sechdule" translatesAutoresizingMaskIntoConstraints="NO" id="ZFN-6A-bk8" customClass="MSBImageView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="299" width="414" height="201"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Time Slot" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jfg-hy-kVn">
+                                        <rect key="frame" x="172" y="25" width="70" height="22"/>
+                                        <fontDescription key="fontDescription" name="NunitoSans-Bold" family="Nunito Sans" pointSize="16"/>
+                                        <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <collectionView multipleTouchEnabled="YES" contentMode="scaleToFill" scrollEnabled="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="PlF-vc-Vh4">
+                                        <rect key="frame" x="15" y="62" width="384" height="428"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="5" minimumInteritemSpacing="5" id="Kbo-uM-9lq">
+                                            <size key="itemSize" width="229" height="66"/>
+                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                            <inset key="sectionInset" minX="15" minY="15" maxX="15" maxY="0.0"/>
+                                        </collectionViewFlowLayout>
+                                        <cells>
+                                            <collectionViewCell opaque="NO" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="TimescheduleCollectionViewCell" id="GAA-DR-qeI" customClass="TimescheduleCollectionViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                                <rect key="frame" x="77.5" y="15" width="229" height="66"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <collectionViewCellContentView key="contentView" opaque="NO" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="unj-T2-6gO">
+                                                    <rect key="frame" x="0.0" y="0.0" width="229" height="66"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <subviews>
+                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xc8-Bf-jBH">
+                                                            <rect key="frame" x="3" y="3" width="223" height="60"/>
+                                                            <subviews>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="11:00AM - 04:30PM" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rdM-z2-FJi">
+                                                                    <rect key="frame" x="5" y="22" width="213" height="16.5"/>
+                                                                    <fontDescription key="fontDescription" name="NunitoSans-Regular" family="Nunito Sans" pointSize="12"/>
+                                                                    <color key="textColor" red="0.50196078430000002" green="0.50196078430000002" blue="0.50196078430000002" alpha="1" colorSpace="calibratedRGB"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                            <constraints>
+                                                                <constraint firstItem="rdM-z2-FJi" firstAttribute="centerY" secondItem="Xc8-Bf-jBH" secondAttribute="centerY" id="10P-0b-Mpp"/>
+                                                                <constraint firstAttribute="trailing" secondItem="rdM-z2-FJi" secondAttribute="trailing" constant="5" id="dRa-AR-tUI"/>
+                                                                <constraint firstItem="rdM-z2-FJi" firstAttribute="leading" secondItem="Xc8-Bf-jBH" secondAttribute="leading" constant="5" id="fbL-D3-9Jp"/>
+                                                            </constraints>
+                                                            <userDefinedRuntimeAttributes>
+                                                                <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                                    <real key="value" value="8"/>
+                                                                </userDefinedRuntimeAttribute>
+                                                            </userDefinedRuntimeAttributes>
+                                                        </view>
+                                                    </subviews>
+                                                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <constraints>
+                                                        <constraint firstItem="Xc8-Bf-jBH" firstAttribute="leading" secondItem="unj-T2-6gO" secondAttribute="leading" constant="3" id="BQZ-K6-Jiy"/>
+                                                        <constraint firstAttribute="trailing" secondItem="Xc8-Bf-jBH" secondAttribute="trailing" constant="3" id="IJn-68-f97"/>
+                                                        <constraint firstAttribute="bottom" secondItem="Xc8-Bf-jBH" secondAttribute="bottom" constant="3" id="ZYx-g9-qby"/>
+                                                        <constraint firstItem="Xc8-Bf-jBH" firstAttribute="top" secondItem="unj-T2-6gO" secondAttribute="top" constant="3" id="rKC-Kf-fPn"/>
+                                                    </constraints>
+                                                </collectionViewCellContentView>
+                                                <size key="customSize" width="229" height="66"/>
+                                                <connections>
+                                                    <outlet property="scedularView" destination="Xc8-Bf-jBH" id="q6q-TX-E3V"/>
+                                                    <outlet property="timeSlotLbl" destination="rdM-z2-FJi" id="KN6-Ot-HW2"/>
+                                                </connections>
+                                            </collectionViewCell>
+                                        </cells>
+                                        <connections>
+                                            <outlet property="dataSource" destination="RLi-H4-ceX" id="9QG-SM-5WB"/>
+                                            <outlet property="delegate" destination="RLi-H4-ceX" id="jzE-2E-rei"/>
+                                        </connections>
+                                    </collectionView>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="Wbv-5k-BKO" firstAttribute="top" secondItem="AUg-NL-02X" secondAttribute="top" constant="7" id="2nQ-vn-vzs"/>
+                                    <constraint firstAttribute="height" constant="500" id="3Ix-nX-RkS"/>
+                                    <constraint firstAttribute="bottom" secondItem="PlF-vc-Vh4" secondAttribute="bottom" priority="900" constant="10" id="7Q6-5t-qst"/>
+                                    <constraint firstItem="jfg-hy-kVn" firstAttribute="top" secondItem="AUg-NL-02X" secondAttribute="top" constant="25" id="XNm-5D-aIf"/>
+                                    <constraint firstAttribute="trailing" secondItem="PlF-vc-Vh4" secondAttribute="trailing" constant="15" id="bx4-PR-UDh"/>
+                                    <constraint firstItem="Wbv-5k-BKO" firstAttribute="centerX" secondItem="AUg-NL-02X" secondAttribute="centerX" id="eZV-XN-XMp"/>
+                                    <constraint firstItem="jfg-hy-kVn" firstAttribute="centerX" secondItem="AUg-NL-02X" secondAttribute="centerX" id="hpR-8F-VZZ"/>
+                                    <constraint firstItem="PlF-vc-Vh4" firstAttribute="top" secondItem="jfg-hy-kVn" secondAttribute="bottom" constant="15" id="lKL-bQ-Ere"/>
+                                    <constraint firstItem="PlF-vc-Vh4" firstAttribute="leading" secondItem="AUg-NL-02X" secondAttribute="leading" constant="15" id="yks-fc-zJD"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vuK-e4-DDR" customClass="CustomButton" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="796" width="414" height="100"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="100" id="u9f-7F-hTc"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ySJ-iZ-JeJ" customClass="NavigationHeaderView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="100"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="100" id="G5v-Vb-cBM"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="IKt-ls-efD"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="IKt-ls-efD" firstAttribute="trailing" secondItem="vuK-e4-DDR" secondAttribute="trailing" id="0fA-bR-Xjc"/>
+                            <constraint firstItem="ySJ-iZ-JeJ" firstAttribute="top" secondItem="ns6-K1-mf1" secondAttribute="top" id="79Z-Sd-Yfs"/>
+                            <constraint firstItem="AUg-NL-02X" firstAttribute="leading" secondItem="IKt-ls-efD" secondAttribute="leading" id="8Wd-69-t6O"/>
+                            <constraint firstItem="AUg-NL-02X" firstAttribute="top" secondItem="iOR-Ba-7Gs" secondAttribute="bottom" constant="50" id="Kiv-of-rNM"/>
+                            <constraint firstItem="ySJ-iZ-JeJ" firstAttribute="leading" secondItem="IKt-ls-efD" secondAttribute="leading" id="MDp-wV-DAe"/>
+                            <constraint firstItem="vuK-e4-DDR" firstAttribute="leading" secondItem="IKt-ls-efD" secondAttribute="leading" id="WuR-ws-lKk"/>
+                            <constraint firstAttribute="bottom" secondItem="vuK-e4-DDR" secondAttribute="bottom" id="XRV-65-FnD"/>
+                            <constraint firstItem="iOR-Ba-7Gs" firstAttribute="trailing" secondItem="IKt-ls-efD" secondAttribute="trailing" id="cLh-1D-Fqb"/>
+                            <constraint firstItem="IKt-ls-efD" firstAttribute="trailing" secondItem="ySJ-iZ-JeJ" secondAttribute="trailing" id="gnb-65-BVb"/>
+                            <constraint firstItem="AUg-NL-02X" firstAttribute="trailing" secondItem="IKt-ls-efD" secondAttribute="trailing" id="pVD-IS-fux"/>
+                            <constraint firstAttribute="bottom" secondItem="AUg-NL-02X" secondAttribute="bottom" id="udf-Bn-X0U"/>
+                            <constraint firstItem="iOR-Ba-7Gs" firstAttribute="leading" secondItem="IKt-ls-efD" secondAttribute="leading" id="xox-XY-f5d"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="bottomView" destination="vuK-e4-DDR" id="mVr-t9-qCp"/>
+                        <outlet property="calenderView" destination="iOR-Ba-7Gs" id="p1d-e1-nPi"/>
+                        <outlet property="collectionView" destination="PlF-vc-Vh4" id="MjF-DR-8VD"/>
+                        <outlet property="headerView" destination="ySJ-iZ-JeJ" id="xby-wL-GPU"/>
+                        <outlet property="sechdularViewHeightAnchor" destination="3Ix-nX-RkS" id="qHu-Q3-RKn"/>
+                        <outlet property="timeSechdularView" destination="AUg-NL-02X" id="ndJ-zf-QFw"/>
+                        <outlet property="timeSlotLbl" destination="jfg-hy-kVn" id="MMc-KG-wbF"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="reX-Ma-d4G" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="137.68115942028987" y="180.80357142857142"/>
+        </scene>
+        <!--Pick AddressVC-->
+        <scene sceneID="0x3-92-uiK">
+            <objects>
+                <viewController storyboardIdentifier="PickAddressVC" id="rzD-9q-Ruh" customClass="PickAddressVC" customModule="Yokart_V9_Buyer" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="E8D-UE-f5t">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0Pm-Xa-a17" customClass="PriceDetailBottomView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="796" width="414" height="100"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="100" id="LW2-OW-3Sd"/>
+                                </constraints>
+                            </view>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" bounces="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" bouncesZoom="NO" dataMode="prototypes" style="grouped" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" sectionFooterHeight="18" translatesAutoresizingMaskIntoConstraints="NO" id="obK-gP-g75">
+                                <rect key="frame" x="0.0" y="100" width="414" height="696"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="SelectAddressTableViewCell" id="zmA-W9-G4y" customClass="SelectAddressTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="55.5" width="414" height="44"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="zmA-W9-G4y" id="aus-Qj-vBX">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="44"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="SelectedAddressTableViewCell" id="yij-Go-mJj" customClass="SelectedAddressTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="99.5" width="414" height="44"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="yij-Go-mJj" id="ETs-Jc-gR7">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="44"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="PriceDetailsTableViewCell" id="sTd-Bn-xZm" customClass="PriceDetailsTableViewCell" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="143.5" width="414" height="44"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="sTd-Bn-xZm" id="lE1-GK-iNy">
+                                            <rect key="frame" x="0.0" y="0.0" width="414" height="44"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iJZ-Ge-GSc" customClass="NavigationHeaderView" customModule="Yokart_V9_Buyer" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="100"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="100" id="yBu-1Y-bnI"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="a7e-1j-eEl"/>
+                        <color key="backgroundColor" red="0.92156862750000001" green="0.94901960780000005" blue="0.96078431369999995" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="iJZ-Ge-GSc" firstAttribute="top" secondItem="E8D-UE-f5t" secondAttribute="top" id="9bd-0K-ioP"/>
+                            <constraint firstItem="a7e-1j-eEl" firstAttribute="trailing" secondItem="iJZ-Ge-GSc" secondAttribute="trailing" id="Bb4-ZX-Kpn"/>
+                            <constraint firstItem="0Pm-Xa-a17" firstAttribute="top" secondItem="obK-gP-g75" secondAttribute="bottom" id="Qjw-Vr-Hpq"/>
+                            <constraint firstItem="iJZ-Ge-GSc" firstAttribute="leading" secondItem="a7e-1j-eEl" secondAttribute="leading" id="Tnz-sb-BDW"/>
+                            <constraint firstItem="a7e-1j-eEl" firstAttribute="trailing" secondItem="0Pm-Xa-a17" secondAttribute="trailing" id="Xhw-5Y-oyy"/>
+                            <constraint firstItem="0Pm-Xa-a17" firstAttribute="leading" secondItem="E8D-UE-f5t" secondAttribute="leading" id="cGb-pN-afi"/>
+                            <constraint firstItem="obK-gP-g75" firstAttribute="top" secondItem="iJZ-Ge-GSc" secondAttribute="bottom" id="dVR-zf-6Ao"/>
+                            <constraint firstAttribute="trailing" secondItem="obK-gP-g75" secondAttribute="trailing" id="g79-iF-CjR"/>
+                            <constraint firstItem="obK-gP-g75" firstAttribute="leading" secondItem="a7e-1j-eEl" secondAttribute="leading" id="vmh-qk-rCO"/>
+                            <constraint firstAttribute="bottom" secondItem="0Pm-Xa-a17" secondAttribute="bottom" id="wb9-F0-otW"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="headerView" destination="iJZ-Ge-GSc" id="HrB-zO-y07"/>
+                        <outlet property="priceDetailBottomView" destination="0Pm-Xa-a17" id="Hcr-EM-kQd"/>
+                        <outlet property="tableView" destination="obK-gP-g75" id="cNS-ed-uvP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="anK-Q9-9Xh" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1018.840579710145" y="178.79464285714286"/>
+        </scene>
+    </scenes>
+    <designables>
+        <designable name="ZFN-6A-bk8">
+            <size key="intrinsicContentSize" width="360" height="202"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="bar_icon" width="38" height="6"/>
+        <image name="sechdule" width="360" height="202"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
